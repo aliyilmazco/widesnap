@@ -25,6 +25,15 @@ This document describes the internal architecture and message flow of the WideSn
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
+## Design Principles
+
+- **Manifest V3 Concurrency with Web Locks:** Uses the Web Locks API (`navigator.locks`) with an in-memory queue fallback in [`src/shared/storageLock.ts`](../src/shared/storageLock.ts) to eliminate race conditions between the service worker, popup, and canvas editor.
+- **Service Worker Lifecycle Resilience:** Background capture coordination maintains durable session journals and sequence allocation, enabling clean state rehydration if Chromium terminates idle background workers.
+- **Content Script Hardening:** Region selection and keyboard shortcuts filter untrusted DOM events via `isTrusted` checks, preventing malicious page scripts from spoofing user actions.
+- **Smart Stitching & Fixed-Element Handling:** Full-page capture detects inner scroll containers (`overflow: auto/scroll`) alongside document scrolling, temporarily hiding sticky/fixed elements to avoid duplication before restoring them seamlessly.
+- **Media Isolation via Offscreen Documents:** Tab recording and audio processing operate strictly within an isolated MV3 offscreen document lifecycle, ensuring main-thread stability and proper resource cleanup.
+- **Automatic Storage Garbage Collection:** Ephemeral capture sessions, stale history drafts, and temporary video buffers older than 24 hours are automatically purged during service worker maintenance.
+
 ## Capture Flow
 
 ### 1. Trigger

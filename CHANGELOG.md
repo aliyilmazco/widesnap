@@ -10,6 +10,7 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 - Updated dependencies, including DOMPurify 3.5.2 (bundled through jsPDF) and the Vite build toolchain, to clear every open `npm audit` advisory
 - Updated the test and build tooling to Vitest 5, jsdom 31, jest-dom 8, CRXJS 3, and current Chrome type definitions
+- Redesigned the README with product images, moved its translations to `docs/i18n/`, and moved the developer notes to `docs/development.md` and `docs/architecture.md`
 
 ### Removed
 

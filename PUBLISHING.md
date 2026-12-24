@@ -21,7 +21,7 @@ CI installs the same npm version explicitly and reads Node.js from `.nvmrc`.
 
 ## Pre-Tag Checklist
 
-1. Update `CHANGELOG.md`, all six `README*.md` files, `PRIVACY.md`, and both store-listing documents for user-visible changes.
+1. Update `CHANGELOG.md`, `README.md` and its translations in `docs/i18n/`, `PRIVACY.md`, and both store-listing documents for user-visible changes.
 2. Move release notes out of `[Unreleased]` into the exact version being tagged and use the intended release date.
 3. Confirm `package.json`, the package-lock root, and `manifest.json` use the same version:
 

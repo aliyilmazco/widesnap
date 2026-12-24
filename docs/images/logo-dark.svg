@@ -1,0 +1,68 @@
+<svg width="208" height="200" viewBox="24 28 208 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="orangeRingGrad" x1="60" y1="60" x2="196" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD2A1"/>
+      <stop offset="0.4" stop-color="#FF9A4A"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <radialGradient id="lensOuter" cx="128" cy="128" r="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C3358"/>
+      <stop offset="0.55" stop-color="#0D1B32"/>
+      <stop offset="1" stop-color="#08111F"/>
+    </radialGradient>
+    <radialGradient id="lensMiddle" cx="128" cy="124" r="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A3050"/>
+      <stop offset="0.5" stop-color="#0F2038"/>
+      <stop offset="1" stop-color="#08111F"/>
+    </radialGradient>
+    <radialGradient id="lensPupil" cx="128" cy="126" r="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1828"/>
+      <stop offset="1" stop-color="#050D18"/>
+    </radialGradient>
+    <linearGradient id="glossArc" x1="98" y1="92" x2="148" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bracketOrange" x1="38" y1="38" x2="218" y2="218" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD7A8"/>
+      <stop offset="1" stop-color="#FF8B34"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Corner brackets: diagonal alternating orange / dark navy -->
+  <!-- Top-left: dark navy -->
+  <path d="M56 84H38V54H68" stroke="#6E93CC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top-right: orange -->
+  <path d="M188 54H218V84" stroke="url(#bracketOrange)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom-left: orange -->
+  <path d="M68 202H38V172" stroke="url(#bracketOrange)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom-right: dark navy -->
+  <path d="M218 172V202H188" stroke="#6E93CC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Orange ring -->
+  <circle cx="128" cy="128" r="72" fill="url(#orangeRingGrad)"/>
+
+  <!-- Lens outer body -->
+  <circle cx="128" cy="128" r="60" fill="url(#lensOuter)"/>
+  <!-- Subtle outer ring line -->
+  <circle cx="128" cy="128" r="60" fill="none" stroke="#0A1425" stroke-width="1.5"/>
+
+  <!-- Lens middle ring -->
+  <circle cx="128" cy="128" r="46" fill="url(#lensMiddle)"/>
+  <circle cx="128" cy="128" r="46" fill="none" stroke="#16335C" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- Lens inner dark pupil -->
+  <circle cx="128" cy="128" r="28" fill="url(#lensPupil)"/>
+  <circle cx="128" cy="128" r="28" fill="none" stroke="#0A1628" stroke-width="1"/>
+
+  <!-- Glossy reflection arc -->
+  <path d="M94 110 Q110 86 150 102 Q128 120 94 110Z" fill="url(#glossArc)"/>
+
+  <!-- Secondary subtle reflection on bottom -->
+  <ellipse cx="148" cy="152" rx="18" ry="6" fill="#FFFFFF" fill-opacity="0.04" transform="rotate(-20 148 152)"/>
+
+  <!-- White specular highlight dot -->
+  <circle cx="110" cy="106" r="5.5" fill="#FFFFFF" fill-opacity="0.92"/>
+  <!-- Smaller secondary highlight -->
+  <circle cx="120" cy="114" r="2" fill="#FFFFFF" fill-opacity="0.4"/>
+</svg>
