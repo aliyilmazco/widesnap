@@ -6,10 +6,6 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 ## [Unreleased]
 
-### Changed
-
-- Updated dependencies, including DOMPurify 3.5.2 (bundled through jsPDF) and the Vite build toolchain, to clear every open `npm audit` advisory
-
 ## [1.0.0] - 2026-09-03
 
 ### Added
@@ -71,6 +67,7 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 ### Changed
 
+- Updated dependencies, including DOMPurify 3.5.2 (bundled through jsPDF) and the Vite build toolchain, to clear every open `npm audit` advisory
 - Refined the popup, screenshot editor, export flow, video surfaces, and in-page capture overlays with a consistent Product Craft visual system, clearer operational states, and stronger keyboard/accessibility feedback.
 - Refined the image and video editors into calmer, canvas/player-first workspaces with compact contextual controls, flatter dialogs and status surfaces, a 264px annotation palette, and a streamlined live-preview export flow without redundant metadata
 - Redesigned the local video editor as a full-viewport, player-first workspace with trim, playhead stepping, loop, speed, audio/volume, reset, render progress and cancellation, edited WebM/GIF export, and original download/deletion controls
