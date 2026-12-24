@@ -30,7 +30,6 @@ import {
 } from "@/shared/types";
 
 const OFFSCREEN_DOCUMENT_PATH = "src/offscreen/index.html";
-const VIDEO_RESULT_PATH = "src/video-result/index.html";
 const VIDEO_EDITOR_PATH = "src/video-editor/index.html";
 const VIDEO_START_STORAGE_LOCK = "video-recording-start";
 const VIDEO_CONTROL_STORAGE_LOCK = "video-recording-control";
@@ -743,12 +742,6 @@ function terminalRecoveryError(recordingId: string, cause?: unknown): Error {
   error.name = "VideoRecordingTerminalRecoveryError";
   Object.assign(error, { recordingId });
   return error;
-}
-
-export function getVideoResultUrl(recordingId: string): string {
-  const url = new URL(chrome.runtime.getURL(VIDEO_RESULT_PATH));
-  url.searchParams.set("recordingId", recordingId);
-  return url.toString();
 }
 
 export function getVideoEditorUrl(recordingId: string): string {

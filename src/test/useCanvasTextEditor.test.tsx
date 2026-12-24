@@ -74,7 +74,7 @@ describe("useCanvasTextEditor", () => {
     expect(input?.style.left).toBe("180px");
     expect(input?.style.top).toBe("120px");
     expect(input?.style.transform).toBe("rotate(42deg)");
-    expect(input?.style.transformOrigin).toBe("top left");
+    expect(input?.style.transformOrigin).toBe("left top");
   });
 
   it("records an undoable command when Enter commits new text", () => {

@@ -9,6 +9,11 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 ### Changed
 
 - Updated dependencies, including DOMPurify 3.5.2 (bundled through jsPDF) and the Vite build toolchain, to clear every open `npm audit` advisory
+- Updated the test and build tooling to Vitest 5, jsdom 31, jest-dom 8, CRXJS 3, and current Chrome type definitions
+
+### Removed
+
+- Removed unused editor styles, an unused illustration, and the unused Tailwind CSS build step
 
 ## [1.0.0] - 2026-09-03
 

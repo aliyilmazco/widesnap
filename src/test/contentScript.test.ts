@@ -385,7 +385,7 @@ describe("content script", () => {
       expect(overlay?.style.background).toBe("rgba(9, 19, 33, 0.72)");
       expect(overlay?.style.backdropFilter).toBe("");
       expect(overlay?.style.fontFamily).toBe(
-        '"Avenir Next", "Segoe UI Variable", "SF Pro Display", "Segoe UI", sans-serif',
+        "Avenir Next, Segoe UI Variable, SF Pro Display, Segoe UI, sans-serif",
       );
 
       vi.advanceTimersByTime(1150);

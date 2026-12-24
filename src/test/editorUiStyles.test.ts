@@ -80,9 +80,6 @@ describe("editor utility visual system", () => {
     const contracts: Array<[RegExp, string]> = [
       [/\.tool-settings-eyedropper-btn\s*\{[^}]*border-radius:\s*var\(--ws-radius-1\);/s, "eyedropper"],
       [/\.toolbar-icon-group\s*\{[^}]*border-radius:\s*var\(--ws-radius-2\);/s, "toolbar icon group"],
-      [/\.toolbar-toolrail\s*\{[^}]*border-radius:\s*var\(--ws-radius-3\);/s, "toolbar tool rail"],
-      [/\.toolbar-zoom-card\s*\{[^}]*border-radius:\s*var\(--ws-radius-3\);/s, "toolbar zoom card"],
-      [/\.toolbar-preset-btn\s*\{[^}]*border-radius:\s*var\(--ws-radius-3\);/s, "toolbar preset"],
       [/\.layer-panel-header-btn\s*\{[^}]*border-radius:\s*var\(--ws-radius-1\);/s, "layer header action"],
       [/\.layer-panel-count\s*\{[^}]*border-radius:\s*var\(--ws-radius-1\);/s, "layer count"],
       [/\.layer-inspector-summary-chip\s*\{[^}]*border-radius:\s*var\(--ws-radius-1\);/s, "layer summary"],

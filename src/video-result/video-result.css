@@ -1,10 +1,8 @@
 :root {
   color-scheme: dark;
   --vr-bg: #091321;
-  --vr-bg-soft: #0d1929;
   --vr-surface: #111e30;
   --vr-surface-raised: #16253a;
-  --vr-dialog: #111e30;
   --vr-border: rgba(148, 163, 184, 0.18);
   --vr-border-strong: rgba(148, 163, 184, 0.3);
   --vr-text: #eef4fc;
@@ -28,7 +26,6 @@
   --vr-error-text: #ffd5c5;
   --vr-player: #020408;
   --vr-overlay: rgba(5, 10, 19, 0.76);
-  --vr-shadow: 0 18px 48px rgba(3, 8, 16, 0.22);
   --vr-player-shadow: none;
   --vr-focus: #ffb36b;
   font-family: "Avenir Next", "Segoe UI Variable", "SF Pro Display", "Segoe UI", sans-serif;
@@ -39,10 +36,8 @@
 body[data-theme="dark"] {
   color-scheme: dark;
   --vr-bg: var(--ws-bg);
-  --vr-bg-soft: var(--ws-bg-soft);
   --vr-surface: var(--ws-surface);
   --vr-surface-raised: var(--ws-surface-raised);
-  --vr-dialog: var(--ws-surface);
   --vr-border: var(--ws-border);
   --vr-border-strong: var(--ws-border-strong);
   --vr-text: var(--ws-text);
@@ -66,7 +61,6 @@ body[data-theme="dark"] {
   --vr-error-text: var(--ws-danger);
   --vr-player: #020408;
   --vr-overlay: rgba(5, 10, 19, 0.76);
-  --vr-shadow: var(--ws-shadow-raised);
   --vr-player-shadow: none;
   --vr-focus: var(--ws-focus);
 }
@@ -74,10 +68,8 @@ body[data-theme="dark"] {
 body[data-theme="light"] {
   color-scheme: light;
   --vr-bg: var(--ws-bg);
-  --vr-bg-soft: var(--ws-bg-soft);
   --vr-surface: var(--ws-surface);
   --vr-surface-raised: var(--ws-surface-raised);
-  --vr-dialog: var(--ws-surface);
   --vr-border: var(--ws-border);
   --vr-border-strong: var(--ws-border-strong);
   --vr-text: var(--ws-text);
@@ -101,7 +93,6 @@ body[data-theme="light"] {
   --vr-error-text: var(--ws-danger);
   --vr-player: #111827;
   --vr-overlay: rgba(15, 27, 47, 0.28);
-  --vr-shadow: var(--ws-shadow-raised);
   --vr-player-shadow: none;
   --vr-focus: var(--ws-focus);
 }

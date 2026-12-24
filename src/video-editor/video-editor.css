@@ -1,7 +1,6 @@
 :root {
   color-scheme: dark;
   --ve-bg: #091321;
-  --ve-bg-soft: #0d1929;
   --ve-surface: #111e30;
   --ve-surface-solid: #111e30;
   --ve-surface-raised: #16253a;
@@ -32,7 +31,6 @@
 body[data-theme="dark"] {
   color-scheme: dark;
   --ve-bg: var(--ws-bg);
-  --ve-bg-soft: var(--ws-bg-soft);
   --ve-surface: var(--ws-surface);
   --ve-surface-solid: var(--ws-surface);
   --ve-surface-raised: var(--ws-surface-raised);
@@ -60,7 +58,6 @@ body[data-theme="dark"] {
 body[data-theme="light"] {
   color-scheme: light;
   --ve-bg: var(--ws-bg);
-  --ve-bg-soft: var(--ws-bg-soft);
   --ve-surface: var(--ws-surface);
   --ve-surface-solid: var(--ws-surface);
   --ve-surface-raised: var(--ws-surface-raised);
@@ -408,8 +405,6 @@ button:disabled { cursor: not-allowed; opacity: 0.48; }
   font-size: 11px;
   font-weight: 600;
 }
-.video-editor-retention-note { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0; color: var(--ve-text-muted); font-size: 11px; line-height: 1.5; text-align: center; }
-.video-editor-retention-note svg { width: 15px; height: 15px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; }
 
 .video-result-dialog-overlay {
   position: fixed;
@@ -499,7 +494,6 @@ button:disabled { cursor: not-allowed; opacity: 0.48; }
   .video-editor-actions { align-items: stretch; grid-template-columns: minmax(0, 1fr); }
   .video-editor-actions > * { width: 100%; }
   .video-editor-original-actions > div:last-child { flex-direction: column; }
-  .video-editor-retention-note { align-items: flex-start; padding-inline: 18px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

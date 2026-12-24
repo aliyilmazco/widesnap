@@ -86,16 +86,16 @@ describe("region-selector", () => {
     expect(selection?.style.border).toBe("2px solid rgb(244, 123, 32)");
     expect(selection?.style.backgroundColor).toBe("rgba(244, 123, 32, 0.12)");
     expect(selection?.style.boxShadow).toBe(
-      "inset 0 0 0 1px #101827, 0 0 0 1px #f8fafc",
+      "rgb(16, 24, 39) 0px 0px 0px 1px inset, rgb(248, 250, 252) 0px 0px 0px 1px",
     );
     expect(instructions?.style.borderRadius).toBe("10px");
     expect(instructions?.style.backgroundColor).toBe("rgba(9, 19, 33, 0.96)");
     expect(instructions?.style.boxShadow).toBe(
-      "0 10px 28px rgba(3, 8, 16, 0.28)",
+      "rgba(3, 8, 16, 0.28) 0px 10px 28px",
     );
     expect(keyboardCursor?.style.border).toBe("2px solid rgb(244, 123, 32)");
     expect(keyboardCursor?.style.boxShadow).toBe(
-      "0 0 0 2px #101827, 0 0 0 4px #f8fafc, 0 2px 8px rgba(0, 0, 0, 0.5)",
+      "rgb(16, 24, 39) 0px 0px 0px 2px, rgb(248, 250, 252) 0px 0px 0px 4px, rgba(0, 0, 0, 0.5) 0px 2px 8px",
     );
     expect(keyboardCursor?.getAttribute("style")).not.toMatch(
       /#4a90ff|rgb\(74,\s*144,\s*255\)/i,

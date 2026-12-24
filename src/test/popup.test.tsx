@@ -531,7 +531,7 @@ describe("Popup", () => {
     render(<Popup />);
     const user = userEvent.setup();
 
-    await user.click(screen.getByRole("button", { name: "Switch to light theme" }));
+    await user.click(screen.getByRole("button", { name: "Switch to dark theme" }));
     await user.click(screen.getByRole("button", { name: "Open preferences" }));
     expect(screen.queryByText("Preferences")).not.toBeInTheDocument();
 
