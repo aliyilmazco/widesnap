@@ -2,7 +2,7 @@
 
 WideSnap is packaged as a Chrome extension, not published to npm. `package.json` remains `private: true` to prevent accidental npm publication.
 
-Do not create or push a release tag until the owner explicitly approves it. A pushed `vX.Y.Z` tag triggers `.github/workflows/release.yml`.
+Only the maintainer creates and pushes release tags. A pushed `vX.Y.Z` tag triggers `.github/workflows/release.yml`.
 
 ## Release Toolchain
 
