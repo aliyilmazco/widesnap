@@ -11,6 +11,10 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 - Updated the test and build tooling to Vitest 5, jsdom 31, jest-dom 8, CRXJS 3, and current Chrome type definitions
 - Redesigned the README with product images, moved its translations to `docs/i18n/`, and moved the developer notes to `docs/development.md` and `docs/architecture.md`
 
+### Fixed
+
+- Included the Feather icon license in the packaged extension
+
 ### Removed
 
 - Removed unused editor styles, an unused illustration, and the unused Tailwind CSS build step

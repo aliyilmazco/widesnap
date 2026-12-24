@@ -5,7 +5,7 @@ WideSnap depends on third-party open source packages.
 The release build generates complete license and notice text from the production dependency graph in `package-lock.json`. The packaged extension includes:
 
 - `licenses/LICENSE.txt`: the WideSnap MIT license
-- `licenses/THIRD_PARTY_LICENSES.txt`: deterministic license and notice text for installed production dependencies, including optional production dependencies
+- `licenses/THIRD_PARTY_LICENSES.txt`: deterministic license and notice text for installed production dependencies, including optional production dependencies, followed by the icon artwork notice below
 
 Run the read-only notice validation before release:
 

@@ -28,7 +28,7 @@ import {
   validateToolchain,
 } from "./check-toolchain.mjs";
 import { validateWorkflowSecurity } from "./check-workflow-security.mjs";
-import { generateThirdPartyNotice } from "./generate-third-party-notices.mjs";
+import { generateThirdPartyNotice, readArtworkNotice } from "./generate-third-party-notices.mjs";
 import { packageExtension } from "./package-extension.mjs";
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -728,6 +728,15 @@ test("release packaging is deterministic, checksummed, non-overwriting, and syml
   } finally {
     rmSync(tempRoot, { recursive: true, force: true });
   }
+});
+
+test("third-party notices include the Feather icon license", () => {
+  const { text } = generateThirdPartyNotice(process.cwd());
+  assert.match(text, /^Feather \(inline SVG icon path data\)$/m);
+  assert.match(text, /Copyright \(c\) 2013-2023 Cole Bemis/);
+  assert.match(text, /THE SOFTWARE IS PROVIDED "AS IS"[\s\S]*SOFTWARE\.\n$/);
+  assert.throws(() => readArtworkNotice("# Third-Party Notices\n"), /missing the license text/);
+  assert.throws(() => readArtworkNotice("## Icon artwork\n\n```text\nMIT\n```\n"), /missing the license text/);
 });
 
 test("third-party notices reject stale root metadata and installed package versions", () => {

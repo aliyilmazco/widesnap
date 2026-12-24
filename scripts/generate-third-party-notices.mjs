@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const scriptPath = fileURLToPath(import.meta.url);
 const repoRoot = resolve(dirname(scriptPath), "..");
+const ARTWORK_NOTICE_PATTERN = /^## Icon artwork\n[\s\S]*?^```text\n([\s\S]*?)\n```$/m;
 const LICENSE_FILE_PATTERN = /^(?:licen[cs]e|copying|notice)(?:[._-].*)?$/i;
 
 function packageNameFromPath(packagePath) {
@@ -115,6 +116,16 @@ function readPackageLicenseFiles(packageDir) {
   }));
 }
 
+// Feather icons are copied into the source as path data, so they never appear in
+// the dependency graph. THIRD_PARTY_NOTICES.md is the single source of their notice.
+export function readArtworkNotice(noticesMarkdown) {
+  const text = noticesMarkdown.match(ARTWORK_NOTICE_PATTERN)?.[1].trim();
+  if (!text || !text.includes("Copyright (c)")) {
+    throw new Error("THIRD_PARTY_NOTICES.md is missing the license text under ## Icon artwork.");
+  }
+  return text;
+}
+
 export function generateThirdPartyNotice(rootDir = repoRoot) {
   const packageJson = JSON.parse(readFileSync(resolve(rootDir, "package.json"), "utf8"));
   const packageLock = JSON.parse(readFileSync(resolve(rootDir, "package-lock.json"), "utf8"));
@@ -153,11 +164,24 @@ export function generateThirdPartyNotice(rootDir = repoRoot) {
     );
   }
 
+  const artworkNotice = readArtworkNotice(readFileSync(resolve(rootDir, "THIRD_PARTY_NOTICES.md"), "utf8"));
+  sections.push(
+    [
+      "=".repeat(80),
+      "Feather (inline SVG icon path data)",
+      "License: MIT",
+      "Source: https://github.com/feathericons/feather",
+      "-".repeat(80),
+      artworkNotice,
+    ].join("\n"),
+  );
+
   const header = [
     "WideSnap Third-Party License Notices",
     "",
     "Generated deterministically from the production dependency graph in package-lock.json.",
     "The list intentionally includes installed optional production dependencies.",
+    "Icon artwork copied into the source is listed last.",
     "",
   ].join("\n");
 
