@@ -4,6 +4,8 @@
 
 Tam sayfa ekran görüntüleri yakalamak, bunları yerleşik bir editörde işaretlemek ve dokümanlar, incelemeler ve hata raporları için şık çıktılar dışa aktarmak için açık kaynaklı Chrome uzantısı.
 
+**[WideSnap'i Chrome Web Store'dan yükle](https://chromewebstore.google.com/detail/widesnap/onicbgkgciahihhpfajilabieiemfnea)**
+
 ## Özellikler
 
 - Kaydır-ve-birleştir akışıyla tam sayfa yakalama

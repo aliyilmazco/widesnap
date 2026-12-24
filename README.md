@@ -4,6 +4,8 @@
 
 Open source Chrome extension for capturing full-page screenshots, annotating them in a built-in editor, and exporting polished assets for docs, reviews, and bug reports.
 
+**[Install WideSnap from the Chrome Web Store](https://chromewebstore.google.com/detail/widesnap/onicbgkgciahihhpfajilabieiemfnea)**
+
 ## Features
 
 - Full page capture with scroll-and-stitch flow

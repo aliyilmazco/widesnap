@@ -4,6 +4,8 @@
 
 Open-Source-Chrome-Erweiterung zum Erfassen von Screenshots ganzer Seiten, zum Kommentieren in einem integrierten Editor und zum Exportieren gepflegter Ergebnisse für Dokumentationen, Reviews und Fehlerberichte.
 
+**[WideSnap aus dem Chrome Web Store installieren](https://chromewebstore.google.com/detail/widesnap/onicbgkgciahihhpfajilabieiemfnea)**
+
 ## Funktionen
 
 - Erfassung ganzer Seiten mit Scroll- und Zusammenfüge-Ablauf

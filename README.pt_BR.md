@@ -4,6 +4,8 @@
 
 Extensão do Chrome de código aberto para capturar capturas de página inteira, anotá-las em um editor integrado e exportar recursos caprichados para documentação, revisões e relatórios de bugs.
 
+**[Instale o WideSnap pela Chrome Web Store](https://chromewebstore.google.com/detail/widesnap/onicbgkgciahihhpfajilabieiemfnea)**
+
 ## Recursos
 
 - Captura de página inteira com fluxo de rolagem e junção

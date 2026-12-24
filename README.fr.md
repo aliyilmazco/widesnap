@@ -4,6 +4,8 @@
 
 Extension Chrome open source pour capturer des captures de page entière, les annoter dans un éditeur intégré et exporter des ressources soignées pour la documentation, les revues et les rapports de bogues.
 
+**[Installer WideSnap depuis le Chrome Web Store](https://chromewebstore.google.com/detail/widesnap/onicbgkgciahihhpfajilabieiemfnea)**
+
 ## Fonctionnalités
 
 - Capture de page entière avec un flux de défilement et d'assemblage
