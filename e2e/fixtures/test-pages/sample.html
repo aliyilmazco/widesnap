@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WideSnap E2E Test Page</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; }
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f97316, #1e293b);
+      color: white;
+      font-size: 3rem;
+      font-weight: 800;
+    }
+    .section {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: #1e293b;
+    }
+    .section:nth-child(even) { background: #f1f5f9; }
+    .fixed-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 48px;
+      background: #0f172a;
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 0 16px;
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+  <div class="fixed-header">WideSnap test page — fixed header</div>
+  <div class="hero">Hero Section</div>
+  <div class="section">Section 2</div>
+  <div class="section">Section 3</div>
+</body>
+</html>

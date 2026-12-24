@@ -1,0 +1,82 @@
+:root {
+  --ws-font-sans: "Avenir Next", "Segoe UI Variable", "SF Pro Display", "Segoe UI", sans-serif;
+  --ws-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --ws-space-1: 4px;
+  --ws-space-2: 8px;
+  --ws-space-3: 12px;
+  --ws-space-4: 16px;
+  --ws-control-compact: 32px;
+  --ws-control-standard: 36px;
+  --ws-control-primary: 44px;
+  --ws-radius-1: 8px;
+  --ws-radius-2: 10px;
+  --ws-radius-3: 12px;
+  --ws-motion-fast: 140ms;
+  --ws-motion-standard: 180ms;
+  --ws-ease: cubic-bezier(0.2, 0, 0, 1);
+  --ws-shadow-raised: 0 18px 48px rgba(3, 8, 16, 0.22);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ws-bg: #091321;
+  --ws-bg-soft: #0d1929;
+  --ws-surface: #111e30;
+  --ws-surface-raised: #16253a;
+  --ws-surface-muted: #0c1726;
+  --ws-border: rgba(148, 163, 184, 0.18);
+  --ws-border-strong: rgba(148, 163, 184, 0.3);
+  --ws-text: #eef4fc;
+  --ws-text-secondary: #a9b7ca;
+  --ws-text-muted: #8495ad;
+  --ws-accent: #f47b20;
+  --ws-accent-hover: #ff8a31;
+  --ws-on-accent: #101827;
+  --ws-accent-soft: rgba(244, 123, 32, 0.14);
+  --ws-accent-border: rgba(244, 123, 32, 0.42);
+  --ws-success: #4ade80;
+  --ws-warning: #fbbf24;
+  --ws-danger: #fb7185;
+  --ws-danger-soft: rgba(159, 35, 58, 0.2);
+  --ws-on-danger: #101827;
+  --ws-danger-hover: #ff8fa0;
+  --ws-success-strong: #166534;
+  --ws-on-success: #ffffff;
+  --ws-focus: #ffb36b;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --ws-bg: #edf1f5;
+  --ws-bg-soft: #f5f7fa;
+  --ws-surface: #ffffff;
+  --ws-surface-raised: #f8fafc;
+  --ws-surface-muted: #eef2f6;
+  --ws-border: rgba(37, 56, 88, 0.13);
+  --ws-border-strong: rgba(37, 56, 88, 0.22);
+  --ws-text: #142033;
+  --ws-text-secondary: #52647d;
+  --ws-text-muted: #5d6d84;
+  --ws-accent: #b94708;
+  --ws-accent-hover: #9f3d05;
+  --ws-on-accent: #ffffff;
+  --ws-accent-soft: rgba(232, 103, 19, 0.1);
+  --ws-accent-border: rgba(185, 71, 8, 0.38);
+  --ws-success: #15803d;
+  --ws-warning: #a16207;
+  --ws-danger: #be123c;
+  --ws-danger-soft: rgba(190, 18, 60, 0.08);
+  --ws-on-danger: #ffffff;
+  --ws-danger-hover: #9f1239;
+  --ws-success-strong: #166534;
+  --ws-on-success: #ffffff;
+  --ws-focus: #8a3500;
+  --ws-shadow-raised: 0 18px 44px rgba(37, 56, 88, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ws-motion-fast: 0.01ms;
+    --ws-motion-standard: 0.01ms;
+  }
+}

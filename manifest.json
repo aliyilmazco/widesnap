@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "default_locale": "en",
+  "version": "1.0.0",
+  "minimum_chrome_version": "130",
+  "description": "__MSG_extensionDescription__",
+  "homepage_url": "https://github.com/aliyilmazco/widesnap",
+  "permissions": ["activeTab", "downloads", "storage", "scripting", "unlimitedStorage"],
+  "optional_permissions": ["offscreen", "tabCapture"],
+  "incognito": "not_allowed",
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.ts",
+    "type": "module"
+  },
+  "commands": {
+    "capture-full-page": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "Command+Shift+S"
+      },
+      "description": "__MSG_commandCaptureFullPage__"
+    },
+    "capture-visible-area": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+V",
+        "mac": "Command+Shift+V"
+      },
+      "description": "__MSG_commandCaptureVisibleArea__"
+    },
+    "capture-region": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+E",
+        "mac": "Command+Shift+E"
+      },
+      "description": "__MSG_commandCaptureRegion__"
+    },
+    "pause-resume-video-recording": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+P",
+        "mac": "Command+Shift+P"
+      },
+      "description": "__MSG_commandPauseResumeVideo__"
+    },
+    "stop-video-recording": {
+      "description": "__MSG_commandStopVideo__"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

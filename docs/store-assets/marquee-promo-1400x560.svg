@@ -1,0 +1,90 @@
+<svg width="1400" height="560" viewBox="0 0 1400 560" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1524"/><stop offset="0.55" stop-color="#0a1220"/><stop offset="1" stop-color="#070e19"/></linearGradient><radialGradient id="glow" cx="0.82" cy="0.12" r="0.7"><stop offset="0" stop-color="#f97316" stop-opacity="0.30"/><stop offset="0.4" stop-color="#f97316" stop-opacity="0.11"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient><linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#162742"/><stop offset="1" stop-color="#0d182a"/></linearGradient></defs>
+  <rect width="1400" height="560" fill="url(#bgGrad)"/>
+  <rect width="1400" height="560" fill="url(#glow)"/>
+  <rect x="96" y="96" width="1208" height="368" rx="54" fill="url(#cardGrad)" stroke="#233a58" stroke-opacity="0.9"/>
+  <g transform="translate(166,166) scale(0.890625)"><defs>
+    <linearGradient id="orangeRingGrad_mq" x1="60" y1="60" x2="196" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD2A1"/>
+      <stop offset="0.4" stop-color="#FF9A4A"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <radialGradient id="lensOuter_mq" cx="128" cy="128" r="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C3358"/>
+      <stop offset="0.55" stop-color="#0D1B32"/>
+      <stop offset="1" stop-color="#08111F"/>
+    </radialGradient>
+    <radialGradient id="lensMiddle_mq" cx="128" cy="124" r="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A3050"/>
+      <stop offset="0.5" stop-color="#0F2038"/>
+      <stop offset="1" stop-color="#08111F"/>
+    </radialGradient>
+    <radialGradient id="lensPupil_mq" cx="128" cy="126" r="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1828"/>
+      <stop offset="1" stop-color="#050D18"/>
+    </radialGradient>
+    <linearGradient id="glossArc_mq" x1="98" y1="92" x2="148" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bracketOrange_mq" x1="38" y1="38" x2="218" y2="218" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD7A8"/>
+      <stop offset="1" stop-color="#FF8B34"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Corner brackets: diagonal alternating orange / dark navy -->
+  <!-- Top-left: dark navy -->
+  <path d="M56 84H38V54H68" stroke="#16335C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top-right: orange -->
+  <path d="M188 54H218V84" stroke="url(#bracketOrange_mq)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom-left: orange -->
+  <path d="M68 202H38V172" stroke="url(#bracketOrange_mq)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom-right: dark navy -->
+  <path d="M218 172V202H188" stroke="#16335C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Orange ring -->
+  <circle cx="128" cy="128" r="72" fill="url(#orangeRingGrad_mq)"/>
+
+  <!-- Lens outer body -->
+  <circle cx="128" cy="128" r="60" fill="url(#lensOuter_mq)"/>
+  <!-- Subtle outer ring line -->
+  <circle cx="128" cy="128" r="60" fill="none" stroke="#0A1425" stroke-width="1.5"/>
+
+  <!-- Lens middle ring -->
+  <circle cx="128" cy="128" r="46" fill="url(#lensMiddle_mq)"/>
+  <circle cx="128" cy="128" r="46" fill="none" stroke="#16335C" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- Lens inner dark pupil -->
+  <circle cx="128" cy="128" r="28" fill="url(#lensPupil_mq)"/>
+  <circle cx="128" cy="128" r="28" fill="none" stroke="#0A1628" stroke-width="1"/>
+
+  <!-- Glossy reflection arc -->
+  <path d="M94 110 Q110 86 150 102 Q128 120 94 110Z" fill="url(#glossArc_mq)"/>
+
+  <!-- Secondary subtle reflection on bottom -->
+  <ellipse cx="148" cy="152" rx="18" ry="6" fill="#FFFFFF" fill-opacity="0.04" transform="rotate(-20 148 152)"/>
+
+  <!-- White specular highlight dot -->
+  <circle cx="110" cy="106" r="5.5" fill="#FFFFFF" fill-opacity="0.92"/>
+  <!-- Smaller secondary highlight -->
+  <circle cx="120" cy="114" r="2" fill="#FFFFFF" fill-opacity="0.4"/></g>
+  <text x="474" y="246" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="104" font-weight="820" fill="#edf4ff" letter-spacing="-2.5">WideSnap</text>
+  <g fill="#101f35" stroke="#2b4568" stroke-width="2">
+    <rect x="476" y="292" width="170" height="118" rx="28"/>
+    <rect x="670" y="292" width="170" height="118" rx="28"/>
+    <rect x="864" y="292" width="170" height="118" rx="28"/>
+    <rect x="1058" y="292" width="170" height="118" rx="28"/>
+  </g>
+  <g fill="none" stroke="#d4e3f7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="536" y="313" width="50" height="72" rx="8"/>
+    <path d="M546 331h30M546 344h30M546 357h20"/>
+    <path d="M704 329h74a12 12 0 0 1 12 12v26a12 12 0 0 1-12 12h-74a12 12 0 0 1-12-12v-26a12 12 0 0 1 12-12Z"/>
+    <path d="m733 340 28 15-28 15Z" fill="#fdba74" stroke="none"/>
+    <path d="m899 371 52-52 18 18-52 52-22 4Z"/>
+    <path d="m940 329 18 18M906 376l16 16" stroke="#fdba74"/>
+    <path d="M1096 359v25h92v-25M1142 314v58M1121 350l21 22 21-22"/>
+  </g>
+  <circle cx="561" cy="392" r="6" fill="#fdba74"/>
+  <circle cx="1142" cy="395" r="6" fill="#5ee2b5"/>
+</svg>

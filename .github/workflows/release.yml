@@ -1,0 +1,106 @@
+name: Release
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install pinned npm
+        run: npm install --global npm@11.11.1
+
+      - name: Verify release toolchain
+        run: npm run toolchain:check
+
+      - name: Install dependencies without lifecycle scripts
+        run: npm ci --ignore-scripts
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run release validation
+        run: npm run release:check
+
+      - name: Upload Playwright failure artifacts
+        if: failure()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: widesnap-playwright-${{ github.workflow }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: coverage/playwright-results
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Resolve artifact name
+        id: artifact
+        shell: bash
+        run: |
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            artifact_name="widesnap-${GITHUB_REF_NAME}"
+          else
+            artifact_name="widesnap-manual-${GITHUB_RUN_ID}"
+          fi
+          echo "name=${artifact_name}" >> "${GITHUB_OUTPUT}"
+
+      - name: Package deterministic extension bundle
+        run: npm run package:extension -- --output "${{ steps.artifact.outputs.name }}.zip"
+
+      - name: Upload validated release artifact
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: widesnap-bundle-${{ github.run_id }}
+          path: |
+            ${{ steps.artifact.outputs.name }}.zip
+            ${{ steps.artifact.outputs.name }}.zip.sha256
+          if-no-files-found: error
+          retention-days: 14
+
+  publish-release:
+    if: github.event_name == 'push' && github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
+    needs: validate-and-package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download validated release artifact
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          name: widesnap-bundle-${{ github.run_id }}
+          path: release-artifacts
+
+      - name: Verify release artifact checksum
+        working-directory: release-artifacts
+        run: sha256sum --check widesnap-*.zip.sha256
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@3d0d9888cb7fd7b750713d6e236d1fcb99157228 # v3
+        with:
+          files: |
+            release-artifacts/widesnap-*.zip
+            release-artifacts/widesnap-*.zip.sha256
+          fail_on_unmatched_files: true
+          generate_release_notes: true

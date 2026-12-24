@@ -1,0 +1,1314 @@
+{
+  "extensionName": {
+    "message": "WideSnap",
+    "description": "The display name of the extension."
+  },
+  "extensionDescription": {
+    "message": "Capturez, annotez et exportez des pages entières et enregistrez l'onglet actif ou une zone choisie en vidéo WebM locale",
+    "description": "The description of the extension shown in the Chrome Web Store and extension manager."
+  },
+  "captureFullPage": {
+    "message": "Capturer la page entière",
+    "description": "Label for the full page capture button."
+  },
+  "captureFullPageDesc": {
+    "message": "Faites défiler, assemblez et ouvrez directement dans l'éditeur",
+    "description": "Description for the full page capture button."
+  },
+  "captureVisibleArea": {
+    "message": "Zone visible",
+    "description": "Label for the visible area capture button."
+  },
+  "captureVisibleAreaDesc": {
+    "message": "Capture rapide de ce qui est à l'écran",
+    "description": "Description for the visible area capture button."
+  },
+  "preferences": {
+    "message": "Préférences",
+    "description": "Title for the preferences/settings page."
+  },
+  "aboutNavLabel": {
+    "message": "À propos",
+    "description": "Label for the About navigation button in the popup header."
+  },
+  "aboutTagline": {
+    "message": "Outil de capture gratuit et open source",
+    "description": "Tagline shown in the popup About view."
+  },
+  "supportHeading": {
+    "message": "Soutenir le développement",
+    "description": "Heading for the donation section in the About view."
+  },
+  "supportDescription": {
+    "message": "Votre soutien maintient WideSnap gratuit et activement entretenu.",
+    "description": "Description for the donation section in the About view."
+  },
+  "supportSponsorsLabel": {
+    "message": "GitHub Sponsors",
+    "description": "Primary donation CTA label."
+  },
+  "supportSponsorsSubtext": {
+    "message": "Soutien récurrent",
+    "description": "Subtext for the GitHub Sponsors CTA."
+  },
+  "supportCoffeeLabel": {
+    "message": "Offrez-moi un café",
+    "description": "Secondary donation CTA label."
+  },
+  "supportCoffeeSubtext": {
+    "message": "Don unique",
+    "description": "Subtext for the Buy Me a Coffee CTA."
+  },
+  "aboutLinksHeading": {
+    "message": "Liens",
+    "description": "Heading for the secondary link row in the About view."
+  },
+  "aboutLinkReportIssue": {
+    "message": "Signaler un problème",
+    "description": "Label for the issue tracker link in the About view."
+  },
+  "aboutLinkPrivacy": {
+    "message": "Confidentialité",
+    "description": "Label for the privacy link in the About view."
+  },
+  "aboutLinkLicense": {
+    "message": "Licence MIT",
+    "description": "Label for the license link in the About view."
+  },
+  "backToMain": {
+    "message": "Retour",
+    "description": "Label for the button that returns to the main popup view."
+  },
+  "defaultExport": {
+    "message": "Export par défaut",
+    "description": "Label for the default export format setting."
+  },
+  "presentation": {
+    "message": "Présentation",
+    "description": "Label for the export presentation style setting."
+  },
+  "captureSettle": {
+    "message": "Délai de capture",
+    "description": "Label for the scroll delay setting."
+  },
+  "exportPadding": {
+    "message": "Marge d'export",
+    "description": "Label for the export padding setting."
+  },
+  "showRecentCaptures": {
+    "message": "Afficher les captures récentes",
+    "description": "Label for the toggle to show/hide recent captures."
+  },
+  "clearRecentCaptures": {
+    "message": "Effacer les captures récentes",
+    "description": "Label for the button to clear capture history."
+  },
+  "recentCaptures": {
+    "message": "Captures récentes",
+    "description": "Header for the recent captures section."
+  },
+  "storedLocally": {
+    "message": "Stocké localement",
+    "description": "Trust signal indicating data is stored locally."
+  },
+  "resumeLatestDraft": {
+    "message": "Reprendre le dernier brouillon",
+    "description": "Button to resume the most recent draft."
+  },
+  "exportScreenshot": {
+    "message": "Exporter la capture",
+    "description": "Title of the export dialog."
+  },
+  "exportSubtitle": {
+    "message": "Choisissez le format de sortie et le nom du fichier avant d'enregistrer.",
+    "description": "Subtitle of the export dialog."
+  },
+  "livePreview": {
+    "message": "Aperçu en direct",
+    "description": "Label for the live preview section in export dialog."
+  },
+  "framePresets": {
+    "message": "Préréglages de cadre",
+    "description": "Label for the frame presets section in export dialog."
+  },
+  "format": {
+    "message": "Format",
+    "description": "Label for the export format selector."
+  },
+  "quality": {
+    "message": "Qualité : $PERCENT$%",
+    "description": "Label for the quality slider.",
+    "placeholders": {
+      "percent": {
+        "content": "$1",
+        "example": "90"
+      }
+    }
+  },
+  "filename": {
+    "message": "Nom du fichier",
+    "description": "Label for the filename input."
+  },
+  "cancel": {
+    "message": "Annuler",
+    "description": "Cancel button label."
+  },
+  "download": {
+    "message": "Télécharger",
+    "description": "Download button label."
+  },
+  "exporting": {
+    "message": "Exportation...",
+    "description": "Label shown while export is in progress."
+  },
+  "popupSettingsCopy": {
+    "message": "Définissez vos valeurs par défaut de capture et d'export selon votre façon de travailler.",
+    "description": "Subtitle for the popup preferences panel."
+  },
+  "changesSavedAutomatically": {
+    "message": "Les modifications sont enregistrées automatiquement.",
+    "description": "Footer copy for the popup preferences panel."
+  },
+  "openPreferences": {
+    "message": "Ouvrir les préférences",
+    "description": "Accessible label for opening popup preferences."
+  },
+  "popupHeaderSubtitle": {
+    "message": "Capturer, annoter, exporter",
+    "description": "Short subtitle in the popup header."
+  },
+  "popupHeroKicker": {
+    "message": "Flux de capture ciblé",
+    "description": "Kicker copy in the popup hero."
+  },
+  "popupHeroTitle": {
+    "message": "Capturez, annotez et partagez une capture soignée en une seule passe.",
+    "description": "Main popup hero title."
+  },
+  "dismissFocusedCaptureFlow": {
+    "message": "Masquer le flux de capture ciblé",
+    "description": "Libellé accessible pour masquer définitivement le guide de capture du popup."
+  },
+  "delayedCapture": {
+    "message": "Capture différée",
+    "description": "Tooltip for delayed capture button."
+  },
+  "delaySeconds": {
+    "message": "Délai $SECONDS$s",
+    "description": "Delayed capture option label.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "removeFromHistory": {
+    "message": "Retirer de l'historique",
+    "description": "Tooltip for removing a recent capture."
+  },
+  "showLatestCount": {
+    "message": "Afficher les $COUNT$ dernières",
+    "description": "Button label to collapse recent captures.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "6"
+      }
+    }
+  },
+  "showAllCount": {
+    "message": "Tout afficher ($COUNT$)",
+    "description": "Button label to expand all recent captures.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "20"
+      }
+    }
+  },
+  "fullPageShortcutCopy": {
+    "message": "Raccourci page entière. Les autres touches de capture se trouvent dans les raccourcis d'extensions de Chrome.",
+    "description": "Popup footer copy explaining keyboard shortcuts."
+  },
+  "captureModeFullPage": {
+    "message": "Page entière",
+    "description": "Display label for full page captures."
+  },
+  "captureModeVisibleArea": {
+    "message": "Zone visible",
+    "description": "Display label for visible area captures."
+  },
+  "captureModeRegion": {
+    "message": "Région",
+    "description": "Display label for region captures."
+  },
+  "captureModeFallback": {
+    "message": "Capture",
+    "description": "Fallback display label for unknown capture modes."
+  },
+  "presentationRaw": {
+    "message": "Brut",
+    "description": "Display label for raw export presentation."
+  },
+  "presentationStudio": {
+    "message": "Studio",
+    "description": "Display label for studio export presentation."
+  },
+  "presentationPaper": {
+    "message": "Papier",
+    "description": "Display label for paper export presentation."
+  },
+  "presentationSpotlight": {
+    "message": "Projecteur",
+    "description": "Display label for spotlight export presentation."
+  },
+  "presentationFallback": {
+    "message": "Cadre",
+    "description": "Fallback display label for export presentation."
+  },
+  "closeExportDialog": {
+    "message": "Fermer la boîte de dialogue d'export",
+    "description": "Accessible label for closing the export dialog."
+  },
+  "renderedExportPreview": {
+    "message": "Aperçu d'export rendu",
+    "description": "Alt text for the rendered export preview image."
+  },
+  "exportPresetLabel": {
+    "message": "Préréglage $KICKER$",
+    "description": "Label for the selected export preset.",
+    "placeholders": {
+      "kicker": {
+        "content": "$1",
+        "example": "Share"
+      }
+    }
+  },
+  "customFrame": {
+    "message": "Cadre personnalisé",
+    "description": "Label for custom export frame settings."
+  },
+  "formatHintPng": {
+    "message": "Idéal pour des captures d'interface nettes et des annotations en couches.",
+    "description": "PNG export format hint."
+  },
+  "formatHintJpg": {
+    "message": "Fichiers plus petits pour les pages riches en photos.",
+    "description": "JPG export format hint."
+  },
+  "formatHintWebp": {
+    "message": "Compression moderne avec un bon équilibre qualité-taille.",
+    "description": "WebP export format hint."
+  },
+  "formatHintPdf": {
+    "message": "Sortie de document portable pour les revues et les transmissions.",
+    "description": "PDF export format hint."
+  },
+  "previewPadding": {
+    "message": "Marge",
+    "description": "Export preview padding label."
+  },
+  "previewStatusLive": {
+    "message": "En direct",
+    "description": "Export preview status when rendered preview is available."
+  },
+  "previewStatusFallback": {
+    "message": "Repli",
+    "description": "Export preview status when fallback art is shown."
+  },
+  "renderingPreview": {
+    "message": "Génération de l'aperçu",
+    "description": "Export preview loading title."
+  },
+  "margin": {
+    "message": "Marge",
+    "description": "Label for raw export margin control."
+  },
+  "unexpectedEditorError": {
+    "message": "Une erreur inattendue s'est produite dans l'éditeur.",
+    "description": "Fallback editor error boundary message."
+  },
+  "keyboardHelp": {
+    "message": "Aide clavier",
+    "description": "Kicker for keyboard shortcuts dialog."
+  },
+  "editorShortcuts": {
+    "message": "Raccourcis de l'éditeur",
+    "description": "Title for keyboard shortcuts dialog."
+  },
+  "closeShortcutsDialog": {
+    "message": "Fermer la boîte de dialogue des raccourcis",
+    "description": "Accessible label for closing keyboard shortcuts dialog."
+  },
+  "shortcutSectionDraftView": {
+    "message": "Brouillon et vue",
+    "description": "Keyboard shortcut section title."
+  },
+  "shortcutSectionTools": {
+    "message": "Outils",
+    "description": "Keyboard shortcut section title."
+  },
+  "shortcutSectionSelection": {
+    "message": "Sélection",
+    "description": "Keyboard shortcut section title."
+  },
+  "shortcutTogglePanel": {
+    "message": "Afficher/masquer ce panneau de raccourcis",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutSaveDraft": {
+    "message": "Enregistrer immédiatement le brouillon actuel",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutCopyImage": {
+    "message": "Copier l'image annotée dans le presse-papiers",
+    "description": "Description du raccourci clavier."
+  },
+  "shortcutFitViewport": {
+    "message": "Ajuster la capture à la fenêtre",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutActualZoom": {
+    "message": "Aller au zoom 100%",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutFocusSelection": {
+    "message": "Centrer sur la sélection actuelle",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutZoom": {
+    "message": "Zoomer ou dézoomer",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutSelectTool": {
+    "message": "Outil de sélection",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutCropTool": {
+    "message": "Outil de recadrage",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutDrawTools": {
+    "message": "Dessin, flèche, rectangle ou ellipse",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutAnnotationTools": {
+    "message": "Texte, surlignage, flou, étiquette ou mesure",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutCycleLayers": {
+    "message": "Parcourez les calques avec les flèches ; Entrée sélectionne",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutSelectVisibleLayers": {
+    "message": "Sélectionner tous les calques visibles",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutClipboardLayers": {
+    "message": "Copier, couper ou coller des calques",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutDuplicateSelection": {
+    "message": "Dupliquer la sélection actuelle",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutRemoveSelection": {
+    "message": "Supprimer la sélection actuelle",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutNudgeSmall": {
+    "message": "Déplacer les calques sélectionnés de 1px",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutNudgeLarge": {
+    "message": "Déplacer les calques sélectionnés de 10px",
+    "description": "Keyboard shortcut description."
+  },
+  "captureStudio": {
+    "message": "WideSnap",
+    "description": "Editor toolbar brand title."
+  },
+  "toolPalette": { "message": "Outils d'annotation", "description": "Accessible name for the editor tool palette." },
+  "toolGroupEdit": { "message": "Sélectionner et modifier", "description": "Editor tool palette group label." },
+  "toolGroupAnnotate": { "message": "Annoter", "description": "Editor tool palette group label." },
+  "toolGroupPrivacy": { "message": "Mettre en évidence et masquer", "description": "Editor tool palette group label." },
+  "quickSettings": { "message": "Réglages rapides", "description": "Title for contextual annotation defaults." },
+  "drawingSettings": { "message": "Réglages de dessin", "description": "Accessible name for drawing tool settings." },
+  "shapeSettings": { "message": "Réglages de forme", "description": "Accessible name for shape tool settings." },
+  "textSettings": { "message": "Réglages de texte", "description": "Accessible name for text tool settings." },
+  "highlightSettings": { "message": "Réglages de surlignage", "description": "Accessible name for highlight tool settings." },
+  "blurSettings": { "message": "Réglages de flou", "description": "Accessible name for blur tool settings." },
+  "markerSettings": { "message": "Réglages de repère", "description": "Accessible name for marker tool settings." },
+  "measureSettings": { "message": "Réglages de mesure", "description": "Accessible name for measure tool settings." },
+  "quickColors": { "message": "Couleurs rapides", "description": "Accessible name for quick color choices." },
+  "toolSelect": {
+    "message": "Sélectionner",
+    "description": "Editor select tool label."
+  },
+  "toolCrop": {
+    "message": "Recadrer",
+    "description": "Editor crop tool label."
+  },
+  "toolDraw": {
+    "message": "Dessiner",
+    "description": "Editor freehand draw tool label."
+  },
+  "toolArrow": {
+    "message": "Flèche",
+    "description": "Editor arrow tool label."
+  },
+  "toolRectangle": {
+    "message": "Rectangle",
+    "description": "Editor rectangle tool label."
+  },
+  "toolEllipse": {
+    "message": "Ellipse",
+    "description": "Editor ellipse tool label."
+  },
+  "toolText": {
+    "message": "Texte",
+    "description": "Editor text tool label."
+  },
+  "toolHighlight": {
+    "message": "Surligner",
+    "description": "Editor highlight tool label."
+  },
+  "toolBlur": {
+    "message": "Flou",
+    "description": "Editor blur tool label."
+  },
+  "toolNumberLabel": {
+    "message": "Étiquette numérotée",
+    "description": "Editor number label tool label."
+  },
+  "toolMeasure": {
+    "message": "Mesurer",
+    "description": "Editor measure tool label."
+  },
+  "toolbarRestoringSubtitle": {
+    "message": "Ouverture de la capture et préparation du canevas.",
+    "description": "Editor toolbar subtitle while restoring a capture."
+  },
+  "toolbarEmptySubtitle": {
+    "message": "Chargez une capture pour commencer à annoter, copier et exporter depuis l'éditeur.",
+    "description": "Editor toolbar subtitle when no capture is loaded."
+  },
+  "undo": {
+    "message": "Annuler",
+    "description": "Undo action label."
+  },
+  "redo": {
+    "message": "Rétablir",
+    "description": "Redo action label."
+  },
+  "keyboardShortcuts": {
+    "message": "Raccourcis clavier (?)",
+    "description": "Tooltip for keyboard shortcuts button."
+  },
+  "openKeyboardShortcuts": {
+    "message": "Ouvrir les raccourcis clavier",
+    "description": "Accessible label for keyboard shortcuts button."
+  },
+  "copyToClipboard": {
+    "message": "Copier dans le presse-papiers",
+    "description": "Copy action label."
+  },
+  "export": {
+    "message": "Exporter",
+    "description": "Export action label."
+  },
+  "fit": {
+    "message": "Ajuster",
+    "description": "Status bar fit view action."
+  },
+  "focus": {
+    "message": "Centrer",
+    "description": "Status bar focus selection action."
+  },
+  "zoomOut": {
+    "message": "Dézoomer",
+    "description": "Accessible label for zoom out action."
+  },
+  "zoomIn": {
+    "message": "Zoomer",
+    "description": "Accessible label for zoom in action."
+  },
+  "resetDraft": {
+    "message": "Réinitialiser le brouillon",
+    "description": "Status bar draft reset action."
+  },
+  "selectedLayers": {
+    "message": "Sélectionnés : $COUNT$ calques",
+    "description": "Status bar multi-selection label.",
+    "placeholders": {
+      "count": { "content": "$1", "example": "3" }
+    }
+  },
+  "selectedLayer": {
+    "message": "Sélectionné : $LAYER$",
+    "description": "Status bar selected layer label.",
+    "placeholders": {
+      "layer": { "content": "$1", "example": "Rectangle" }
+    }
+  },
+  "statusHintNoImage": {
+    "message": "Capturez ou rouvrez une capture pour activer les commandes d'édition.",
+    "description": "Status bar hint when no capture is loaded."
+  },
+  "statusHintCrop": {
+    "message": "Faites glisser pour cadrer le recadrage · Entrée pour appliquer · Échap pour annuler",
+    "description": "Status bar hint for crop mode."
+  },
+  "statusHintText": {
+    "message": "Cliquez pour ajouter du texte · Double-cliquez sur un texte existant pour le modifier",
+    "description": "Status bar hint for text mode."
+  },
+  "statusHintLine": {
+    "message": "Faites glisser pour dessiner · Maintenez Maj pour verrouiller les angles par pas de 45°",
+    "description": "Status bar hint for arrow and measure tools."
+  },
+  "statusHintRectangle": {
+    "message": "Faites glisser pour dessiner · Maintenez Maj pour un carré parfait",
+    "description": "Status bar hint for rectangle tool."
+  },
+  "statusHintEllipse": {
+    "message": "Faites glisser pour dessiner · Maintenez Maj pour un cercle parfait",
+    "description": "Status bar hint for ellipse tool."
+  },
+  "statusHintSelectMany": {
+    "message": "Ctrl/Cmd+A sélectionne les calques visibles · Ctrl/Cmd+C copie l'ensemble · Ctrl/Cmd+D duplique · Suppr supprime",
+    "description": "Status bar hint for multi-selection."
+  },
+  "statusHintSelectLayer": {
+    "message": "Naviguez avec les flèches du panneau Calques · Ctrl/Cmd+A sélectionne les calques visibles · Ctrl/Cmd+C copie · Ctrl/Cmd+V colle",
+    "description": "Status bar hint for selected layer."
+  },
+  "statusHintSelect": {
+    "message": "Cliquez sur un calque ou faites glisser pour sélectionner au lasso · Ctrl/Cmd+A sélectionne les calques visibles · Espace+Glisser pour déplacer",
+    "description": "Status bar hint for select mode."
+  },
+  "statusHintDefault": {
+    "message": "Ctrl/Cmd+Molette pour zoomer · Espace+Glisser pour déplacer",
+    "description": "Default status bar hint."
+  },
+  "savingDraft": {
+    "message": "Enregistrement du brouillon",
+    "description": "Draft save status label."
+  },
+  "draftSaveFailed": {
+    "message": "Échec de l'enregistrement du brouillon",
+    "description": "Draft save error status label."
+  },
+  "draftSaved": {
+    "message": "Brouillon enregistré",
+    "description": "Draft saved status label."
+  },
+  "draftSavedAt": {
+    "message": "Brouillon enregistré $TIME$",
+    "description": "Draft saved status with time.",
+    "placeholders": {
+      "time": { "content": "$1", "example": "10:30 AM" }
+    }
+  },
+  "selectionMulti": {
+    "message": "Sélection multiple",
+    "description": "Canvas selection HUD kicker for multiple selected layers."
+  },
+  "selectedLayerKicker": {
+    "message": "Calque sélectionné",
+    "description": "Canvas selection HUD kicker for one selected layer."
+  },
+  "selectionMultiCopy": {
+    "message": "Faites glisser un calque sélectionné pour déplacer l'ensemble · Ctrl/Cmd+C copie l'ensemble · Ctrl/Cmd+A sélectionne les calques visibles",
+    "description": "Canvas HUD help for multiple selected layers."
+  },
+  "selectionLayerCopy": {
+    "message": "Naviguez avec les flèches du panneau Calques · Ctrl/Cmd+A sélectionne les calques visibles · Ctrl/Cmd+C copie · Ctrl/Cmd+V colle",
+    "description": "Canvas HUD help for one selected layer."
+  },
+  "cropMode": {
+    "message": "Mode recadrage",
+    "description": "Canvas crop mode guide kicker."
+  },
+  "cropGuideCopy": {
+    "message": "Faites glisser pour cadrer une prise plus serrée. Appuyez sur Entrée pour appliquer ou Échap pour annuler une fois le recadrage dessiné.",
+    "description": "Canvas crop guide copy."
+  },
+  "applyCrop": {
+    "message": "Appliquer le recadrage",
+    "description": "Apply crop button label."
+  },
+  "layers": {
+    "message": "Calques",
+    "description": "Layer panel title."
+  },
+  "layerPanelLockedSubtitle": {
+    "message": "Chargez une capture pour débloquer les outils de pile et l'édition des calques.",
+    "description": "Layer panel subtitle when no capture is loaded."
+  },
+  "layerPanelSubtitle": {
+    "message": "Réorganisez et gérez vos annotations",
+    "description": "Layer panel subtitle when a capture is loaded."
+  },
+  "selectAll": {
+    "message": "Tout sélectionner",
+    "description": "Layer panel select all action."
+  },
+  "deselectAll": {
+    "message": "Tout désélectionner",
+    "description": "Layer panel deselect all action."
+  },
+  "clear": {
+    "message": "Effacer",
+    "description": "Layer panel clear selection action."
+  },
+  "noCaptureLoaded": {
+    "message": "Aucune capture chargée",
+    "description": "Layer panel empty title."
+  },
+  "layerPanelNoCaptureCopy": {
+    "message": "Capturez ou rouvrez une capture pour commencer à créer des calques d'annotation et les gérer ici.",
+    "description": "Layer panel empty copy when no capture is loaded."
+  },
+  "noLayersYet": {
+    "message": "Aucun calque pour l'instant",
+    "description": "Layer panel empty title when no layers exist."
+  },
+  "layerPanelNoLayersCopy": {
+    "message": "Dessinez, écrivez, floutez ou surlignez pour construire votre pile ici.",
+    "description": "Layer panel empty copy when no layers exist."
+  },
+  "visibleCount": {
+    "message": "$COUNT$ visibles",
+    "description": "Visible layer count.",
+    "placeholders": { "count": { "content": "$1", "example": "3" } }
+  },
+  "lockedCount": {
+    "message": "$COUNT$ verrouillés",
+    "description": "Locked layer count.",
+    "placeholders": { "count": { "content": "$1", "example": "2" } }
+  },
+  "hideLayer": {
+    "message": "Masquer le calque",
+    "description": "Layer visibility action label."
+  },
+  "showLayer": {
+    "message": "Afficher le calque",
+    "description": "Layer visibility action label."
+  },
+  "lockLayer": {
+    "message": "Verrouiller le calque",
+    "description": "Layer lock action label."
+  },
+  "unlockLayer": {
+    "message": "Déverrouiller le calque",
+    "description": "Layer unlock action label."
+  },
+  "delete": {
+    "message": "Supprimer",
+    "description": "Delete action label."
+  },
+  "deleteLayer": {
+    "message": "Supprimer le calque",
+    "description": "Delete layer action label."
+  },
+  "layerStateVisible": {
+    "message": "Visible",
+    "description": "Layer metadata state for visible layers."
+  },
+  "layerStateHidden": {
+    "message": "Masqué",
+    "description": "Layer metadata state for hidden layers."
+  },
+  "layerStateLocked": {
+    "message": "Verrouillé",
+    "description": "Layer metadata state for locked layers."
+  },
+  "layerStateEditable": {
+    "message": "Modifiable",
+    "description": "Layer metadata state for unlocked layers."
+  },
+  "layerFallbackText": {
+    "message": "Texte",
+    "description": "Fallback title for a text annotation layer."
+  },
+  "layerTitleMarker": {
+    "message": "Repère $NUMBER$",
+    "description": "Default title for a numbered marker layer.",
+    "placeholders": {
+      "number": { "content": "$1", "example": "3" }
+    }
+  },
+  "layerTitleMeasurement": {
+    "message": "Mesure $ORDER$",
+    "description": "Default title for a measurement layer.",
+    "placeholders": {
+      "order": { "content": "$1", "example": "2" }
+    }
+  },
+  "layerTitleFreehand": {
+    "message": "Main levée $ORDER$",
+    "description": "Default title for a freehand layer.",
+    "placeholders": {
+      "order": { "content": "$1", "example": "2" }
+    }
+  },
+  "layerTitleHighlight": {
+    "message": "Surlignage $ORDER$",
+    "description": "Default title for a highlight layer.",
+    "placeholders": {
+      "order": { "content": "$1", "example": "2" }
+    }
+  },
+  "layerTitleGeneric": {
+    "message": "$TYPE$ $ORDER$",
+    "description": "Default title for a generic annotation layer.",
+    "placeholders": {
+      "type": { "content": "$1", "example": "Rectangle" },
+      "order": { "content": "$2", "example": "2" }
+    }
+  },
+  "layerTypeArrow": {
+    "message": "Flèche",
+    "description": "Layer type label."
+  },
+  "layerTypeBlur": {
+    "message": "Flou",
+    "description": "Layer type label."
+  },
+  "layerTypeEllipse": {
+    "message": "Ellipse",
+    "description": "Layer type label."
+  },
+  "layerTypeFreehand": {
+    "message": "Main levée",
+    "description": "Layer type label."
+  },
+  "layerTypeHighlight": {
+    "message": "Surlignage",
+    "description": "Layer type label."
+  },
+  "layerTypeMeasure": {
+    "message": "Mesure",
+    "description": "Layer type label."
+  },
+  "layerTypeNumberLabel": {
+    "message": "Repère",
+    "description": "Layer type label."
+  },
+  "layerTypeRectangle": {
+    "message": "Rectangle",
+    "description": "Layer type label."
+  },
+  "layerTypeText": {
+    "message": "Texte",
+    "description": "Layer type label."
+  },
+  "inspectorEmptySubtitle": {
+    "message": "Chargez une capture pour débloquer les outils de calque.",
+    "description": "Layer inspector subtitle when no capture is loaded."
+  },
+  "inspectorEmptyCopy": {
+    "message": "Une fois une capture chargée, sélectionner une annotation affichera ici les commandes de géométrie, texte et style.",
+    "description": "Layer inspector empty copy."
+  },
+  "inspectorPickLayerSubtitle": {
+    "message": "Choisissez un calque pour ajuster ses détails.",
+    "description": "Layer inspector subtitle when no layer is selected."
+  },
+  "inspectorPickLayerCopy": {
+    "message": "Sélectionnez n'importe quelle annotation du canevas ou de la pile pour modifier le texte, la géométrie et le style visuel ici.",
+    "description": "Layer inspector no-selection copy."
+  },
+  "duplicate": {
+    "message": "Dupliquer",
+    "description": "Duplicate action label."
+  },
+  "duplicateSelection": {
+    "message": "Dupliquer la sélection",
+    "description": "Duplicate selection action label."
+  },
+  "deleteSelection": {
+    "message": "Supprimer la sélection",
+    "description": "Delete selection action label."
+  },
+  "fillMode": {
+    "message": "Mode de remplissage",
+    "description": "Layer inspector fill mode label."
+  },
+  "inspector": {
+    "message": "Inspecteur",
+    "description": "Title of the layer inspector panel."
+  },
+  "layersSelected": {
+    "message": "$COUNT$ calques sélectionnés",
+    "description": "Subtitle when multiple layers are selected.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "somethingWentWrong": {
+    "message": "Une erreur s'est produite",
+    "description": "Error boundary title."
+  },
+  "reloadEditor": {
+    "message": "Recharger l'éditeur",
+    "description": "Button to reload the editor after an error."
+  },
+  "switchToLight": {
+    "message": "Passer en clair",
+    "description": "Tooltip for switching from dark theme to light theme."
+  },
+  "switchToDark": {
+    "message": "Passer en sombre",
+    "description": "Tooltip for switching from light theme to dark theme."
+  },
+  "switchToLightTheme": {
+    "message": "Passer au thème clair",
+    "description": "Accessible label for switching from dark theme to light theme."
+  },
+  "switchToDarkTheme": {
+    "message": "Passer au thème sombre",
+    "description": "Accessible label for switching from light theme to dark theme."
+  },
+  "lightMode": {
+    "message": "Mode clair",
+    "description": "Tooltip for the editor theme button when light mode will be selected."
+  },
+  "darkMode": {
+    "message": "Mode sombre",
+    "description": "Tooltip for the editor theme button when dark mode will be selected."
+  },
+  "duplicateShort": {
+    "message": "Dupl",
+    "description": "Short duplicate button label in compact inspector controls."
+  },
+  "deleteShort": {
+    "message": "Suppr",
+    "description": "Short delete button label in compact inspector controls."
+  },
+  "layerSettings": {
+    "message": "Paramètres de $LAYER$",
+    "description": "Layer inspector subtitle for one selected layer.",
+    "placeholders": {
+      "layer": {
+        "content": "$1",
+        "example": "Rectangle"
+      }
+    }
+  },
+  "layerName": {
+    "message": "Nom du calque",
+    "description": "Layer inspector field label for the layer name."
+  },
+  "copy": {
+    "message": "Texte",
+    "description": "Layer inspector text copy field label."
+  },
+  "positionX": {
+    "message": "X",
+    "description": "Layer inspector X coordinate field label."
+  },
+  "positionY": {
+    "message": "Y",
+    "description": "Layer inspector Y coordinate field label."
+  },
+  "width": {
+    "message": "Largeur",
+    "description": "Layer inspector width field label."
+  },
+  "height": {
+    "message": "Hauteur",
+    "description": "Layer inspector height field label."
+  },
+  "angle": {
+    "message": "Angle",
+    "description": "Layer inspector rotation field label."
+  },
+  "degrees": {
+    "message": "degrés",
+    "description": "Layer inspector rotation unit."
+  },
+  "radiusX": {
+    "message": "Rayon X",
+    "description": "Layer inspector horizontal radius field label."
+  },
+  "radiusY": {
+    "message": "Rayon Y",
+    "description": "Layer inspector vertical radius field label."
+  },
+  "textColor": {
+    "message": "Couleur du texte",
+    "description": "Layer inspector text color field label."
+  },
+  "stroke": {
+    "message": "Contour",
+    "description": "Layer inspector stroke color field label."
+  },
+  "tint": {
+    "message": "Teinte",
+    "description": "Layer inspector highlight tint field label."
+  },
+  "fill": {
+    "message": "Remplissage",
+    "description": "Layer inspector fill color field label."
+  },
+  "fillModeOutline": {
+    "message": "Contour",
+    "description": "Layer inspector outline fill mode label."
+  },
+  "fillModeSoft": {
+    "message": "Doux",
+    "description": "Layer inspector soft fill mode label."
+  },
+  "fillModeSolid": {
+    "message": "Plein",
+    "description": "Layer inspector solid fill mode label."
+  },
+  "softFillActive": {
+    "message": "Remplissage doux actif",
+    "description": "Layer inspector note for soft fill mode."
+  },
+  "outlineOnly": {
+    "message": "Contour uniquement",
+    "description": "Layer inspector note for transparent fill mode."
+  },
+  "strokeWidth": {
+    "message": "Épaisseur du contour",
+    "description": "Layer inspector stroke-width field label."
+  },
+  "textSize": {
+    "message": "Taille du texte",
+    "description": "Layer inspector text-size field label."
+  },
+  "opacity": {
+    "message": "Opacité",
+    "description": "Layer inspector opacity field label."
+  },
+  "intensity": {
+    "message": "Intensité",
+    "description": "Layer inspector blur intensity field label."
+  },
+  "markerNumber": {
+    "message": "Numéro de repère",
+    "description": "Layer inspector marker number field label."
+  },
+  "markerSize": {
+    "message": "Taille du repère",
+    "description": "Layer inspector number-label size field label."
+  },
+  "regionSelection": {
+    "message": "Sélection de région",
+    "description": "Accessible label for the region selector overlay."
+  },
+  "captureCountdown": {
+    "message": "La capture commence dans $SECONDS$ secondes.",
+    "description": "Annonce accessible du compte à rebours avant le début d'une capture.",
+    "placeholders": {
+      "seconds": { "content": "$1", "example": "3" }
+    }
+  },
+  "captureCountdownOne": {
+    "message": "La capture commence dans 1 seconde.",
+    "description": "Annonce accessible du compte à rebours au singulier avant le début d'une capture."
+  },
+  "commandCaptureFullPage": {
+    "message": "Capturer la page entière",
+    "description": "Description for the full page capture keyboard shortcut."
+  },
+  "commandCaptureVisibleArea": {
+    "message": "Capturer la zone visible",
+    "description": "Description for the visible area capture keyboard shortcut."
+  },
+  "commandCaptureRegion": {
+    "message": "Capturer la région",
+    "description": "Description for the region capture keyboard shortcut."
+  },
+  "editorEmptyDefaultKicker": {
+    "message": "Aucune capture chargée",
+    "description": "Kicker shown in the editor when no capture is loaded."
+  },
+  "editorEmptyDefaultTitle": {
+    "message": "Démarrez depuis la fenêtre contextuelle de l'extension ou rouvrez un élément récent.",
+    "description": "Title shown in the editor when no capture is loaded."
+  },
+  "editorEmptyDefaultCopy": {
+    "message": "Une fois une capture d'écran chargée, les outils d'annotation, d'exportation et de copie deviendront utiles ici.",
+    "description": "Body copy shown in the editor when no capture is loaded."
+  },
+  "editorEmptyRestoreFailedKicker": {
+    "message": "Échec de la restauration",
+    "description": "Kicker shown when a capture could not be restored."
+  },
+  "editorEmptyRestoreFailedTitle": {
+    "message": "Cette capture n'a pas pu être rouverte correctement.",
+    "description": "Title shown when a capture could not be restored."
+  },
+  "editorEmptyRestoreFailedCopy": {
+    "message": "Essayez de rouvrir l'élément depuis les Captures récentes ou créez une nouvelle capture depuis la fenêtre contextuelle.",
+    "description": "Body copy shown when a capture could not be restored."
+  },
+  "editorEmptyCaptureUnavailableKicker": {
+    "message": "Capture indisponible",
+    "description": "Kicker shown when a recent item no longer has image data."
+  },
+  "editorEmptyCaptureUnavailableTitle": {
+    "message": "Cet élément récent n'a plus de données d'image.",
+    "description": "Title shown when a recent item no longer has image data."
+  },
+  "editorEmptyCaptureUnavailableCopy": {
+    "message": "Ouvrez la fenêtre contextuelle et capturez à nouveau la page, ou rouvrez un autre élément récent qui a toujours son image stockée.",
+    "description": "Body copy shown when a recent item no longer has image data."
+  },
+  "editorEmptySessionExpiredKicker": {
+    "message": "Session expirée",
+    "description": "Kicker shown when the editor tab lost its temporary capture payload."
+  },
+  "editorEmptySessionExpiredTitle": {
+    "message": "Cet onglet de l'éditeur a perdu sa charge de capture temporaire.",
+    "description": "Title shown when the editor tab lost its temporary capture payload."
+  },
+  "editorEmptySessionExpiredCopy": {
+    "message": "Les sessions temporaires sont de courte durée. Rouvrez un élément d'historique enregistré ou capturez à nouveau la page depuis la fenêtre contextuelle.",
+    "description": "Body copy shown when the editor tab lost its temporary capture payload."
+  },
+  "editorEmptyOpeningCaptureKicker": {
+    "message": "Ouverture de la capture",
+    "description": "Kicker shown while a capture is being prepared for editing."
+  },
+  "editorEmptyOpeningCaptureTitle": {
+    "message": "Préparation de la capture d'écran pour l'édition.",
+    "description": "Title shown while a capture is being prepared for editing."
+  },
+  "editorEmptyOpeningCaptureCopy": {
+    "message": "Les captures volumineuses ou de page entière peuvent prendre un moment à restaurer dans l'éditeur.",
+    "description": "Body copy shown while a capture is being prepared for editing."
+  },
+  "captureSuccessFullPage": {
+    "message": "Capture de page entière ouverte dans l'éditeur.",
+    "description": "Capture feedback message shown after a successful full-page capture."
+  },
+  "captureSuccessRegion": {
+    "message": "Capture de région ouverte dans l'éditeur.",
+    "description": "Capture feedback message shown after a successful region capture."
+  },
+  "captureSuccessVisibleArea": {
+    "message": "Capture de zone visible ouverte dans l'éditeur.",
+    "description": "Capture feedback message shown after a successful visible-area capture."
+  },
+  "captureFailed": {
+    "message": "La capture a échoué. Veuillez réessayer.",
+    "description": "Fallback capture feedback message when capture fails for an unknown reason."
+  },
+  "captureFinishVideoStart": { "message": "Terminez le démarrage vidéo en cours avant de capturer une image.", "description": "UI message." },
+  "captureAlreadyActive": { "message": "Une capture d'écran est déjà en cours.", "description": "UI message." },
+  "captureFinishVideoRecording": { "message": "Terminez l'enregistrement vidéo en cours avant de capturer une image.", "description": "UI message." },
+  "captureFinishVideoRegionSelection": { "message": "Terminez la sélection de zone vidéo en cours avant de capturer une image.", "description": "UI message." },
+  "captureUnavailableFullPage": { "message": "La capture de page entière n'est pas disponible dans cet onglet.", "description": "UI message." },
+  "captureUnavailableVisibleArea": { "message": "La capture de la zone visible n'est pas disponible dans cet onglet.", "description": "UI message." },
+  "captureUnavailableRegion": { "message": "La capture de région n'est pas disponible dans cet onglet.", "description": "UI message." },
+  "captureSupportExtensionVisibleOnly": { "message": "Les pages d'extension et les visionneuses intégrées prennent uniquement en charge la capture de la zone visible.", "description": "UI message." },
+  "captureSupportBrowserVisibleOnly": { "message": "Les pages contrôlées par le navigateur prennent uniquement en charge la capture de la zone visible.", "description": "UI message." },
+  "captureFallbackVisibleArea": { "message": "La zone visible a été capturée à la place de la page entière.", "description": "UI message." },
+  "captureFallbackNoScrollMetadataDetail": { "message": "La page n'a pas fourni les données de défilement ; la vue actuelle a donc été capturée.", "description": "UI message." },
+  "captureVisibleNoExtraContentDetail": { "message": "La page ne contenait aucun autre contenu défilable ; la vue actuelle a donc été capturée.", "description": "UI message." },
+  "captureFallbackBlockedPageDetail": { "message": "Cette page a bloqué l'assistant de défilement ; seule la vue actuelle a donc été capturée.", "description": "UI message." },
+  "captureEditorNotOpenedDetail": { "message": "L'éditeur ne s'est pas ouvert pour cette tentative.", "description": "UI message." },
+  "videoRecordingNotStartedDetail": { "message": "L'enregistrement vidéo n'a pas démarré.", "description": "UI message." },
+  "videoRegionSelectionNotStartedDetail": { "message": "La sélection de la zone vidéo n'a pas démarré.", "description": "UI message." },
+  "videoNoRecordingSavedDetail": { "message": "Aucune vidéo n'a été enregistrée pour cette tentative.", "description": "UI message." },
+  "videoControlFailedDetail": { "message": "La commande d'enregistrement vidéo n'a pas pu être exécutée.", "description": "UI message." },
+  "videoRecoveryRetainedDetail": { "message": "La session d'enregistrement a été conservée pour permettre une nouvelle tentative de récupération.", "description": "UI message." },
+  "videoSavedRetryDetail": { "message": "L'enregistrement est toujours stocké localement. Rouvrez WideSnap pour réessayer.", "description": "UI message." },
+  "draftAlreadyUpToDate": { "message": "Le brouillon est déjà à jour", "description": "UI message." },
+  "copiedToClipboard": { "message": "Copié dans le presse-papiers !", "description": "UI message." },
+  "copyFailed": { "message": "Échec de la copie", "description": "UI message." },
+  "resetDraftFailed": { "message": "Le brouillon n'a pas pu être réinitialisé. Veuillez réessayer.", "description": "UI message." },
+  "resetDraftConfirmTitle": { "message": "Réinitialiser ce brouillon ?", "description": "UI message." },
+  "resetDraftConfirmDescription": { "message": "Les modifications enregistrées seront supprimées et la capture d'origine restaurée. Cette action est irréversible.", "description": "UI message." },
+  "resettingDraft": { "message": "Réinitialisation…", "description": "UI message." },
+  "exportFailed": { "message": "L'exportation a échoué. Veuillez réessayer.", "description": "UI message." },
+  "defaultText": { "message": "Texte", "description": "UI message." },
+  "layerMovedUp": { "message": "Calque déplacé vers le haut", "description": "UI message." },
+  "layerMovedDown": { "message": "Calque déplacé vers le bas", "description": "UI message." },
+  "statusLayerCountOne": { "message": "$COUNT$ calque", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "statusLayerCountOther": { "message": "$COUNT$ calques", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "zoom": { "message": "Zoom", "description": "UI message." },
+  "toolbarLoadedSubtitleOne": { "message": "$COUNT$ annotation · outil $TOOL$ actif", "description": "UI message.", "placeholders": { "count": { "content": "$1" }, "tool": { "content": "$2" } } },
+  "toolbarLoadedSubtitleOther": { "message": "$COUNT$ annotations · outil $TOOL$ actif", "description": "UI message.", "placeholders": { "count": { "content": "$1" }, "tool": { "content": "$2" } } },
+  "invalidExportFilename": { "message": "Saisissez un nom de fichier valide avant l'exportation.", "description": "UI message." },
+  "exportCanvasFailed": { "message": "Impossible de créer le canevas d'exportation", "description": "UI message." },
+  "exportBlobFailed": { "message": "Impossible de créer le fichier d'exportation", "description": "UI message." },
+  "downloadNotCreated": { "message": "Chrome n'a pas lancé le téléchargement.", "description": "UI message." },
+  "downloadBlocked": { "message": "Chrome a bloqué le téléchargement.", "description": "UI message." },
+  "downloadInterrupted": { "message": "Le téléchargement ne s’est pas terminé. Veuillez réessayer.", "description": "UI message." },
+  "downloadUnverified": { "message": "Le téléchargement a démarré, mais son achèvement n’a pas pu être vérifié. Vérifiez les téléchargements du navigateur avant de réessayer.", "description": "UI message." },
+  "exportFailedWithReason": { "message": "Échec de l'exportation : $REASON$", "description": "UI message.", "placeholders": { "reason": { "content": "$1" } } },
+  "exportPresetRawLabel": { "message": "Brut", "description": "UI message." },
+  "exportPresetRawKicker": { "message": "Exact", "description": "UI message." },
+  "exportPresetRawDescription": { "message": "Sans cadre. Idéal lorsque seul le canevas propre est nécessaire.", "description": "UI message." },
+  "exportPresetSocialLabel": { "message": "Carte sociale", "description": "UI message." },
+  "exportPresetSocialKicker": { "message": "Partager", "description": "UI message." },
+  "exportPresetSocialDescription": { "message": "Fond de studio chaleureux avec un espacement équilibré pour des publications soignées.", "description": "UI message." },
+  "exportPresetReviewLabel": { "message": "Feuille de révision", "description": "UI message." },
+  "exportPresetReviewKicker": { "message": "Révision", "description": "UI message." },
+  "exportPresetReviewDescription": { "message": "Cadre façon papier pour des retours et une transmission plus sereins.", "description": "UI message." },
+  "exportPresetSpotlightLabel": { "message": "Projecteur", "description": "UI message." },
+  "exportPresetSpotlightKicker": { "message": "Vedette", "description": "UI message." },
+  "exportPresetSpotlightDescription": { "message": "Scène radiale très contrastée pour des captures de style marketing.", "description": "UI message." },
+  "originalCaptureNotFound": { "message": "Capture d'origine introuvable", "description": "UI message." },
+  "originalCaptureRestoreFailed": { "message": "La capture d'origine n'a pas pu être restaurée", "description": "UI message." },
+  "draftDiscarded": { "message": "Brouillon supprimé", "description": "UI message." },
+  "draftDiscardFailed": { "message": "Impossible de supprimer le brouillon", "description": "UI message." },
+  "layerCopied": { "message": "Calque copié", "description": "UI message." },
+  "layersCopied": { "message": "$COUNT$ calques copiés", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "layerCut": { "message": "Calque coupé", "description": "UI message." },
+  "layersCut": { "message": "$COUNT$ calques coupés", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "layerPasted": { "message": "Calque collé", "description": "UI message." },
+  "layersPasted": { "message": "$COUNT$ calques collés", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "deleteCaptureFailed": { "message": "La capture n'a pas pu être supprimée. Veuillez réessayer.", "description": "UI message." },
+  "captureRemovedFromHistory": { "message": "$TITLE$ a été supprimée de l’historique.", "description": "UI message.", "placeholders": { "title": { "content": "$1" } } },
+  "screenshot": { "message": "Capture d'écran", "description": "UI message." },
+  "draftReadyToResume": { "message": "Brouillon prêt à reprendre", "description": "UI message." },
+  "draft": { "message": "Brouillon", "description": "UI message." },
+  "untitledCapture": { "message": "Capture sans titre", "description": "UI message." },
+  "confirmRemoval": { "message": "Confirmer la suppression", "description": "UI message." },
+  "confirmRemovalHint": { "message": "Cliquez à nouveau sur la coche dans les 5 secondes pour supprimer cette capture.", "description": "UI message." },
+  "clearRecentFailed": { "message": "Les captures récentes n'ont pas pu être effacées. Veuillez réessayer.", "description": "UI message." },
+  "savingPreferences": { "message": "Enregistrement des préférences…", "description": "UI message." },
+  "preferenceSaveFailed": { "message": "Les préférences n'ont pas été enregistrées.", "description": "UI message." },
+  "retry": { "message": "Réessayer", "description": "UI message." },
+  "clearRecentConfirmTitle": { "message": "Effacer les captures récentes ?", "description": "UI message." },
+  "clearRecentConfirmDescription": { "message": "Nombre de captures : $CAPTURES$. Nombre de brouillons : $DRAFTS$. Ce contenu enregistré sera définitivement supprimé.", "description": "UI message.", "placeholders": { "captures": { "content": "$1" }, "drafts": { "content": "$2" } } },
+  "clearRecentConfirmAction": { "message": "Effacer les captures", "description": "UI message." },
+  "clearingRecentCaptures": { "message": "Effacement…", "description": "UI message." },
+  "exportStageImageFailed": { "message": "Impossible de charger l'image de la scène pour l'exportation", "description": "UI message." },
+  "editorImageLoadFailed": { "message": "Impossible de charger l'image de l'éditeur", "description": "UI message." },
+  "imageLoadFailed": { "message": "Impossible de charger l'image", "description": "UI message." },
+  "cropImageLoadFailed": { "message": "Impossible de charger l'image à recadrer", "description": "UI message." },
+  "cropCanvasFailed": { "message": "Impossible de créer le canevas de recadrage", "description": "UI message." },
+  "applyingCrop": { "message": "Application…", "description": "UI message." },
+  "cropFailed": { "message": "Impossible d'appliquer le recadrage. Réessayez.", "description": "UI message." },
+  "canvasWorkspace": { "message": "Canevas de capture d'écran", "description": "UI message." },
+  "videoCapture": { "message": "Enregistrer une vidéo", "description": "UI message." },
+  "videoCaptureDesc": { "message": "Enregistrer cet onglet localement en WebM", "description": "UI message." },
+  "videoQuality": { "message": "Qualité", "description": "UI message." },
+  "videoQuality480": { "message": "480p · Petit fichier", "description": "UI message." },
+  "videoQuality720": { "message": "720p · Équilibré", "description": "UI message." },
+  "videoQuality1080": { "message": "1080p · Haute qualité", "description": "UI message." },
+  "videoIncludeAudio": { "message": "Inclure l'audio de l'onglet", "description": "UI message." },
+  "videoRecordingDisclosureTitle": { "message": "Enregistrer cet onglet ?", "description": "UI message." },
+  "videoRecordingDisclosure": { "message": "WideSnap enregistrera le contenu visible de cet onglet et, si choisi, son audio. La vidéo WebM reste uniquement sur cet appareil ; vous pouvez la supprimer avant, sinon WideSnap la supprime automatiquement après 24 heures.", "description": "UI message." },
+  "videoRecordingContinue": { "message": "Autoriser et enregistrer", "description": "UI message." },
+  "videoStarting": { "message": "Démarrage…", "description": "UI message." },
+  "videoStartingHint": { "message": "Chrome démarre l’enregistrement. Gardez ce popup ouvert jusqu’à l’affichage d’Enregistrement.", "description": "UI message." },
+  "videoRecording": { "message": "Enregistrement vidéo", "description": "UI message." },
+  "videoRecordingLive": { "message": "Enregistrement", "description": "UI message." },
+  "videoPaused": { "message": "En pause", "description": "UI message." },
+  "videoFinalizing": { "message": "Enregistrement de la vidéo…", "description": "UI message." },
+  "videoFinalizingHint": { "message": "Finalisation de l’enregistrement et ouverture de l’éditeur vidéo.", "description": "UI message." },
+  "videoPause": { "message": "Mettre en pause", "description": "UI message." },
+  "videoResume": { "message": "Reprendre", "description": "UI message." },
+  "videoStop": { "message": "Arrêter l’enregistrement", "description": "UI message." },
+  "videoRecordingTab": { "message": "Onglet actif", "description": "UI message." },
+  "videoRecordingSelectedArea": { "message": "Zone sélectionnée", "description": "UI message." },
+  "videoActionFailed": { "message": "L’action vidéo n’a pas pu être effectuée.", "description": "UI message." },
+  "videoPermissionDenied": { "message": "L'autorisation d'enregistrement vidéo n'a pas été accordée.", "description": "UI message." },
+  "videoResultTitle": { "message": "Votre vidéo est prête", "description": "UI message." },
+  "videoResultIntro": { "message": "Prévisualisez l'enregistrement WebM local, puis téléchargez-le ou supprimez-le.", "description": "UI message." },
+  "videoDownloading": { "message": "Téléchargement…", "description": "UI message." },
+  "videoDelete": { "message": "Supprimer la vidéo", "description": "UI message." },
+  "videoUnavailable": { "message": "Cette vidéo n'est plus disponible.", "description": "UI message." },
+  "videoPreviewFailed": { "message": "Cette vidéo n'a pas pu être lue ici. Vous pouvez tout de même télécharger le fichier d'origine.", "description": "UI message." },
+  "videoDownloadFailed": { "message": "Le téléchargement de la vidéo a échoué. Réessayez.", "description": "UI message." },
+  "videoDownloadInterrupted": { "message": "Le téléchargement ne s’est pas terminé. La vidéo originale reste stockée localement.", "description": "UI message." },
+  "videoDownloadUnverified": { "message": "Le téléchargement a commencé, mais sa fin n’a pas pu être confirmée. La vidéo originale reste stockée localement.", "description": "UI message." },
+  "videoDownloadCompleteTitle": { "message": "Téléchargement terminé", "description": "UI message." },
+  "videoDownloadCompleteDescription": { "message": "La vidéo a été téléchargée. Supprimez maintenant l’original local ou conservez-le jusqu’au premier nettoyage au démarrage de l’extension ou à l’accès au résultat après 24 heures.", "description": "UI message." },
+  "videoDeleteLocalCopy": { "message": "Supprimer la copie locale", "description": "UI message." },
+  "videoKeepFor24Hours": { "message": "Conserver jusqu’au nettoyage", "description": "UI message." },
+  "videoDeleteConfirmTitle": { "message": "Supprimer cette vidéo ?", "description": "UI message." },
+  "videoDeleteConfirmDescription": { "message": "Cette action supprime définitivement l’original local et ne peut pas être annulée.", "description": "UI message." },
+  "videoDeletePermanently": { "message": "Supprimer définitivement", "description": "UI message." },
+  "videoDeleting": { "message": "Suppression…", "description": "UI message." },
+  "videoDeleteFailed": { "message": "La vidéo n’a pas pu être supprimée. Réessayez.", "description": "UI message." },
+  "videoLoading": { "message": "Chargement de la vidéo…", "description": "UI message." },
+  "commandPauseResumeVideo": { "message": "Mettre en pause ou reprendre l'enregistrement vidéo", "description": "UI message." },
+  "commandStopVideo": { "message": "Arrêter l'enregistrement vidéo", "description": "UI message." },
+  "videoRecordSelectedArea": { "message": "Enregistrer la zone sélectionnée", "description": "UI message." },
+  "videoRegionDisclosureTitle": { "message": "Enregistrer une zone sélectionnée ?", "description": "UI message." },
+  "videoRegionDisclosure": { "message": "WideSnap enregistrera uniquement la zone que vous sélectionnez dans cet onglet et, si demandé, son audio. La vidéo WebM reste uniquement sur cet appareil ; vous pouvez la supprimer avant, sinon WideSnap la supprime automatiquement après 24 heures.", "description": "UI message." },
+  "videoSelectArea": { "message": "Sélectionner une zone", "description": "UI message." },
+  "videoRegionSelectionTitle": { "message": "Sélectionnez la zone à enregistrer", "description": "UI message." },
+  "videoRegionSelectionInstructions": { "message": "Faites glisser pour sélectionner. Au clavier, déplacez le curseur avec les flèches ; appuyez sur Espace ou Entrée pour définir le point de départ, redimensionnez avec les flèches, puis validez avec Entrée. Maintenez Maj pour accélérer ; Échap annule.", "description": "UI message." },
+  "videoEdit": { "message": "Modifier la vidéo", "description": "UI message." },
+  "videoEditTitle": { "message": "Modifiez votre vidéo", "description": "UI message." },
+  "videoEditIntro": { "message": "Ajustez le début et la fin, conservez ou coupez le son de l’onglet, puis téléchargez le WebM modifié.", "description": "UI message." },
+  "videoTrimRange": { "message": "Plage de découpe", "description": "UI message." },
+  "videoTrimStart": { "message": "Début", "description": "UI message." },
+  "videoTrimEnd": { "message": "Fin", "description": "UI message." },
+  "videoSeconds": { "message": "secondes", "description": "UI message." },
+  "videoKeepAudio": { "message": "Conserver l’audio de l’onglet", "description": "UI message." },
+  "videoPreviewTrim": { "message": "Prévisualiser la découpe", "description": "UI message." },
+  "videoDownloadEdited": { "message": "Télécharger la vidéo modifiée", "description": "UI message." },
+  "videoCancelRender": { "message": "Annuler le rendu", "description": "UI message." },
+  "videoRendering": { "message": "Rendu de la vidéo : $PERCENT$ %", "description": "UI message.", "placeholders": { "percent": { "content": "$1", "example": "42" } } },
+  "videoRenderFailed": { "message": "Impossible de générer la vidéo modifiée. Réessayez.", "description": "UI message." },
+  "videoResetEdits": { "message": "Réinitialiser les modifications", "description": "UI message." },
+  "videoOriginalRecording": { "message": "Enregistrement original", "description": "UI message." },
+  "videoDownloadOriginal": { "message": "Télécharger l’original", "description": "UI message." },
+  "videoOriginalPreserved": { "message": "Votre enregistrement original reste inchangé et stocké localement.", "description": "UI message." },
+  "videoRecentRecordings": { "message": "Vidéos récentes", "description": "Titre du popup pour les vidéos locales conservées." },
+  "videoOpenResult": { "message": "Ouvrir la vidéo : $TITLE$", "description": "Libellé accessible pour rouvrir une vidéo conservée.", "placeholders": { "title": { "content": "$1", "example": "Présentation du produit" } } },
+  "videoSpeed": { "message": "Vitesse", "description": "UI message." },
+  "videoSetStart": { "message": "Définir le début ( [ )", "description": "UI message." },
+  "videoSetEnd": { "message": "Définir la fin ( ] )", "description": "UI message." },
+  "videoStepBack": { "message": "-0.1s", "description": "UI message." },
+  "videoStepForward": { "message": "+0.1s", "description": "UI message." },
+  "videoVolume": { "message": "Volume", "description": "UI message." },
+  "videoShortcutsHint": { "message": "Raccourcis : [ (Début) · ] (Fin) · Alt+←/→ (±0.1s)", "description": "UI message." },
+  "blurMode": { "message": "Mode de flou", "description": "UI message." },
+  "blurModeSmooth": { "message": "Lisse", "description": "UI message." },
+  "blurModePixelate": { "message": "Pixéliser", "description": "UI message." },
+  "customColor": { "message": "Couleur personnalisée", "description": "UI message." },
+  "videoDownloadGif": { "message": "Télécharger le GIF", "description": "UI message." },
+  "eyeDropper": { "message": "Prélever la couleur sur l'écran", "description": "UI message." },
+  "cornerRadius": { "message": "Rayon des coins", "description": "UI message." },
+  "arrowEnd": { "message": "Extrémité de flèche", "description": "UI message." },
+  "arrowSingle": { "message": "Simple", "description": "UI message." },
+  "arrowDouble": { "message": "Double", "description": "UI message." },
+  "lineStyle": { "message": "Style de trait", "description": "UI message." },
+  "lineStyleSolid": { "message": "Continu", "description": "UI message." },
+  "lineStyleDashed": { "message": "Tirets", "description": "UI message." },
+  "videoLoopPlayback": { "message": "Boucle", "description": "UI message." },
+  "toolSpotlight": { "message": "Projecteur", "description": "Spotlight tool." },
+  "toolMagnifier": { "message": "Loupe", "description": "Magnifier loupe tool." },
+  "toolStamp": { "message": "Tampon", "description": "Stamp sticker tool." },
+  "layerTypeSpotlight": { "message": "Projecteur", "description": "Spotlight layer label." },
+  "layerTypeMagnifier": { "message": "Loupe", "description": "Magnifier layer label." },
+  "layerTypeStamp": { "message": "Tampon", "description": "Stamp layer label." },
+  "spotlightSettings": { "message": "Paramètres du projecteur", "description": "Spotlight tool settings." },
+  "magnifierSettings": { "message": "Paramètres de la loupe", "description": "Magnifier tool settings." },
+  "stampSettings": { "message": "Paramètres de tampon", "description": "Stamp tool settings." },
+  "spotlightDimOpacity": { "message": "Opacité d'assombrissement", "description": "Spotlight dim opacity." },
+  "magnifierZoom": { "message": "Zoom", "description": "Magnifier zoom factor." },
+  "fontFamily": { "message": "Famille de police", "description": "Text font family." },
+  "textBackground": { "message": "Arrière-plan", "description": "Text background color." },
+  "fontSans": { "message": "Sans", "description": "Sans-serif font family." },
+  "fontSerif": { "message": "Serif", "description": "Serif font family." },
+  "fontMono": { "message": "Mono", "description": "Monospace font family." },
+  "fontComic": { "message": "Comic", "description": "Handwritten comic font family." },
+  "stampCheck": { "message": "Cocher", "description": "Checkmark stamp." },
+  "stampCross": { "message": "Croix", "description": "Cross stamp." },
+  "stampWarning": { "message": "Avertissement", "description": "Warning stamp." },
+  "stampQuestion": { "message": "Question", "description": "Question stamp." },
+  "stampStar": { "message": "Étoile", "description": "Star stamp." },
+  "stampThumbUp": { "message": "Pouce vers le haut", "description": "Thumbs up stamp." },
+  "stampHeart": { "message": "Cœur", "description": "Heart stamp." },
+  "videoGifLimit": { "message": "L’export GIF est limité à 15 secondes par clip.", "description": "Limite de durée pour l’export GIF animé." },
+  "copyingToClipboard": { "message": "Copie dans le presse-papiers…", "description": "Progression de la copie dans le presse-papiers." }
+}

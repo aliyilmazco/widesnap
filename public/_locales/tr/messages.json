@@ -1,0 +1,1314 @@
+{
+  "extensionName": {
+    "message": "WideSnap",
+    "description": "The display name of the extension."
+  },
+  "extensionDescription": {
+    "message": "Tam sayfa ekran görüntüsü alın, işaretleyin, dışa aktarın; etkin sekmeyi veya seçili alanı yerel WebM videosuna kaydedin",
+    "description": "The description of the extension shown in the Chrome Web Store and extension manager."
+  },
+  "captureFullPage": {
+    "message": "Tam Sayfayı Yakala",
+    "description": "Label for the full page capture button."
+  },
+  "captureFullPageDesc": {
+    "message": "Kaydır, birleştir ve doğrudan editörde aç",
+    "description": "Description for the full page capture button."
+  },
+  "captureVisibleArea": {
+    "message": "Görünen Alan",
+    "description": "Label for the visible area capture button."
+  },
+  "captureVisibleAreaDesc": {
+    "message": "Ekranda görünenin hızlı yakalanması",
+    "description": "Description for the visible area capture button."
+  },
+  "preferences": {
+    "message": "Tercihler",
+    "description": "Title for the preferences/settings page."
+  },
+  "aboutNavLabel": {
+    "message": "Hakkında",
+    "description": "Label for the About navigation button in the popup header."
+  },
+  "aboutTagline": {
+    "message": "Ücretsiz ve açık kaynaklı ekran görüntüsü aracı",
+    "description": "Tagline shown in the popup About view."
+  },
+  "supportHeading": {
+    "message": "Geliştirmeyi destekle",
+    "description": "Heading for the donation section in the About view."
+  },
+  "supportDescription": {
+    "message": "Desteğiniz WideSnap'i ücretsiz ve aktif olarak bakımlı tutar.",
+    "description": "Description for the donation section in the About view."
+  },
+  "supportSponsorsLabel": {
+    "message": "GitHub Sponsors",
+    "description": "Primary donation CTA label."
+  },
+  "supportSponsorsSubtext": {
+    "message": "Düzenli destek",
+    "description": "Subtext for the GitHub Sponsors CTA."
+  },
+  "supportCoffeeLabel": {
+    "message": "Bana bir kahve ısmarla",
+    "description": "Secondary donation CTA label."
+  },
+  "supportCoffeeSubtext": {
+    "message": "Tek seferlik bağış",
+    "description": "Subtext for the Buy Me a Coffee CTA."
+  },
+  "aboutLinksHeading": {
+    "message": "Bağlantılar",
+    "description": "Heading for the secondary link row in the About view."
+  },
+  "aboutLinkReportIssue": {
+    "message": "Sorun bildir",
+    "description": "Label for the issue tracker link in the About view."
+  },
+  "aboutLinkPrivacy": {
+    "message": "Gizlilik",
+    "description": "Label for the privacy link in the About view."
+  },
+  "aboutLinkLicense": {
+    "message": "MIT Lisansı",
+    "description": "Label for the license link in the About view."
+  },
+  "backToMain": {
+    "message": "Geri",
+    "description": "Label for the button that returns to the main popup view."
+  },
+  "defaultExport": {
+    "message": "Varsayılan dışa aktarma",
+    "description": "Label for the default export format setting."
+  },
+  "presentation": {
+    "message": "Sunum",
+    "description": "Label for the export presentation style setting."
+  },
+  "captureSettle": {
+    "message": "Yakalama gecikmesi",
+    "description": "Label for the scroll delay setting."
+  },
+  "exportPadding": {
+    "message": "Dışa aktarma boşluğu",
+    "description": "Label for the export padding setting."
+  },
+  "showRecentCaptures": {
+    "message": "Son yakalamaları göster",
+    "description": "Label for the toggle to show/hide recent captures."
+  },
+  "clearRecentCaptures": {
+    "message": "Son yakalamaları temizle",
+    "description": "Label for the button to clear capture history."
+  },
+  "recentCaptures": {
+    "message": "Son Yakalamalar",
+    "description": "Header for the recent captures section."
+  },
+  "storedLocally": {
+    "message": "Yerel olarak saklanır",
+    "description": "Trust signal indicating data is stored locally."
+  },
+  "resumeLatestDraft": {
+    "message": "Son Taslağa Devam Et",
+    "description": "Button to resume the most recent draft."
+  },
+  "exportScreenshot": {
+    "message": "Ekran Görüntüsünü Dışa Aktar",
+    "description": "Title of the export dialog."
+  },
+  "exportSubtitle": {
+    "message": "Kaydetmeden önce çıktı biçimini ve dosya adını seçin.",
+    "description": "Subtitle of the export dialog."
+  },
+  "livePreview": {
+    "message": "Canlı Önizleme",
+    "description": "Label for the live preview section in export dialog."
+  },
+  "framePresets": {
+    "message": "Çerçeve Ön Ayarları",
+    "description": "Label for the frame presets section in export dialog."
+  },
+  "format": {
+    "message": "Biçim",
+    "description": "Label for the export format selector."
+  },
+  "quality": {
+    "message": "Kalite: $PERCENT$%",
+    "description": "Label for the quality slider.",
+    "placeholders": {
+      "percent": {
+        "content": "$1",
+        "example": "90"
+      }
+    }
+  },
+  "filename": {
+    "message": "Dosya adı",
+    "description": "Label for the filename input."
+  },
+  "cancel": {
+    "message": "İptal",
+    "description": "Cancel button label."
+  },
+  "download": {
+    "message": "İndir",
+    "description": "Download button label."
+  },
+  "exporting": {
+    "message": "Dışa aktarılıyor...",
+    "description": "Label shown while export is in progress."
+  },
+  "popupSettingsCopy": {
+    "message": "Yakalama ve dışa aktarma varsayılanlarını çalışma şeklinize göre ayarlayın.",
+    "description": "Subtitle for the popup preferences panel."
+  },
+  "changesSavedAutomatically": {
+    "message": "Değişiklikler otomatik olarak kaydedilir.",
+    "description": "Footer copy for the popup preferences panel."
+  },
+  "openPreferences": {
+    "message": "Tercihleri aç",
+    "description": "Accessible label for opening popup preferences."
+  },
+  "popupHeaderSubtitle": {
+    "message": "Yakala, işaretle, dışa aktar",
+    "description": "Short subtitle in the popup header."
+  },
+  "popupHeroKicker": {
+    "message": "Odaklı yakalama akışı",
+    "description": "Kicker copy in the popup hero."
+  },
+  "popupHeroTitle": {
+    "message": "Tek seferde şık bir ekran görüntüsü yakala, işaretle ve paylaş.",
+    "description": "Main popup hero title."
+  },
+  "dismissFocusedCaptureFlow": {
+    "message": "Odaklı yakalama akışını kapat",
+    "description": "Popup yakalama rehberini kalıcı olarak kapatma erişilebilir etiketi."
+  },
+  "delayedCapture": {
+    "message": "Gecikmeli yakalama",
+    "description": "Tooltip for delayed capture button."
+  },
+  "delaySeconds": {
+    "message": "$SECONDS$sn gecikme",
+    "description": "Delayed capture option label.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "removeFromHistory": {
+    "message": "Geçmişten kaldır",
+    "description": "Tooltip for removing a recent capture."
+  },
+  "showLatestCount": {
+    "message": "Son $COUNT$ göster",
+    "description": "Button label to collapse recent captures.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "6"
+      }
+    }
+  },
+  "showAllCount": {
+    "message": "Tümünü göster ($COUNT$)",
+    "description": "Button label to expand all recent captures.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "20"
+      }
+    }
+  },
+  "fullPageShortcutCopy": {
+    "message": "Tam sayfa kısayolu. Diğer yakalama tuşları Chrome uzantı kısayollarındadır.",
+    "description": "Popup footer copy explaining keyboard shortcuts."
+  },
+  "captureModeFullPage": {
+    "message": "Tam Sayfa",
+    "description": "Display label for full page captures."
+  },
+  "captureModeVisibleArea": {
+    "message": "Görünen Alan",
+    "description": "Display label for visible area captures."
+  },
+  "captureModeRegion": {
+    "message": "Bölge",
+    "description": "Display label for region captures."
+  },
+  "captureModeFallback": {
+    "message": "Yakalama",
+    "description": "Fallback display label for unknown capture modes."
+  },
+  "presentationRaw": {
+    "message": "Ham",
+    "description": "Display label for raw export presentation."
+  },
+  "presentationStudio": {
+    "message": "Stüdyo",
+    "description": "Display label for studio export presentation."
+  },
+  "presentationPaper": {
+    "message": "Kağıt",
+    "description": "Display label for paper export presentation."
+  },
+  "presentationSpotlight": {
+    "message": "Spot",
+    "description": "Display label for spotlight export presentation."
+  },
+  "presentationFallback": {
+    "message": "Çerçeve",
+    "description": "Fallback display label for export presentation."
+  },
+  "closeExportDialog": {
+    "message": "Dışa aktarma penceresini kapat",
+    "description": "Accessible label for closing the export dialog."
+  },
+  "renderedExportPreview": {
+    "message": "Oluşturulan dışa aktarma önizlemesi",
+    "description": "Alt text for the rendered export preview image."
+  },
+  "exportPresetLabel": {
+    "message": "$KICKER$ Ön Ayarı",
+    "description": "Label for the selected export preset.",
+    "placeholders": {
+      "kicker": {
+        "content": "$1",
+        "example": "Share"
+      }
+    }
+  },
+  "customFrame": {
+    "message": "Özel Çerçeve",
+    "description": "Label for custom export frame settings."
+  },
+  "formatHintPng": {
+    "message": "Net arayüz yakalamaları ve katmanlı işaretlemeler için en iyisi.",
+    "description": "PNG export format hint."
+  },
+  "formatHintJpg": {
+    "message": "Fotoğraf ağırlıklı sayfalar için daha küçük dosyalar.",
+    "description": "JPG export format hint."
+  },
+  "formatHintWebp": {
+    "message": "Güçlü kalite-boyut dengesiyle modern sıkıştırma.",
+    "description": "WebP export format hint."
+  },
+  "formatHintPdf": {
+    "message": "İnceleme ve teslim için taşınabilir belge çıktısı.",
+    "description": "PDF export format hint."
+  },
+  "previewPadding": {
+    "message": "Boşluk",
+    "description": "Export preview padding label."
+  },
+  "previewStatusLive": {
+    "message": "Canlı",
+    "description": "Export preview status when rendered preview is available."
+  },
+  "previewStatusFallback": {
+    "message": "Yedek",
+    "description": "Export preview status when fallback art is shown."
+  },
+  "renderingPreview": {
+    "message": "Önizleme Oluşturuluyor",
+    "description": "Export preview loading title."
+  },
+  "margin": {
+    "message": "Kenar boşluğu",
+    "description": "Label for raw export margin control."
+  },
+  "unexpectedEditorError": {
+    "message": "Editörde beklenmeyen bir hata oluştu.",
+    "description": "Fallback editor error boundary message."
+  },
+  "keyboardHelp": {
+    "message": "Klavye Yardımı",
+    "description": "Kicker for keyboard shortcuts dialog."
+  },
+  "editorShortcuts": {
+    "message": "Editör Kısayolları",
+    "description": "Title for keyboard shortcuts dialog."
+  },
+  "closeShortcutsDialog": {
+    "message": "Kısayol penceresini kapat",
+    "description": "Accessible label for closing keyboard shortcuts dialog."
+  },
+  "shortcutSectionDraftView": {
+    "message": "Taslak ve Görünüm",
+    "description": "Keyboard shortcut section title."
+  },
+  "shortcutSectionTools": {
+    "message": "Araçlar",
+    "description": "Keyboard shortcut section title."
+  },
+  "shortcutSectionSelection": {
+    "message": "Seçim",
+    "description": "Keyboard shortcut section title."
+  },
+  "shortcutTogglePanel": {
+    "message": "Bu kısayol panelini aç/kapat",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutSaveDraft": {
+    "message": "Geçerli taslağı hemen kaydet",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutCopyImage": {
+    "message": "Not eklenmiş görseli panoya kopyala",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutFitViewport": {
+    "message": "Ekran görüntüsünü görünüme sığdır",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutActualZoom": {
+    "message": "%100 yakınlaştırmaya geç",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutFocusSelection": {
+    "message": "Geçerli seçime odaklan",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutZoom": {
+    "message": "Yakınlaştır veya uzaklaştır",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutSelectTool": {
+    "message": "Seçim aracı",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutCropTool": {
+    "message": "Kırpma aracı",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutDrawTools": {
+    "message": "Çizim, ok, dikdörtgen veya elips",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutAnnotationTools": {
+    "message": "Metin, vurgu, bulanıklık, etiket veya ölçüm",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutCycleLayers": {
+    "message": "Ok tuşlarıyla katmanlarda gezinin; seçmek için Enter'a basın",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutSelectVisibleLayers": {
+    "message": "Tüm görünür katmanları seç",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutClipboardLayers": {
+    "message": "Katmanları kopyala, kes veya yapıştır",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutDuplicateSelection": {
+    "message": "Geçerli seçimi çoğalt",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutRemoveSelection": {
+    "message": "Geçerli seçimi kaldır",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutNudgeSmall": {
+    "message": "Seçili katmanları 1px kaydır",
+    "description": "Keyboard shortcut description."
+  },
+  "shortcutNudgeLarge": {
+    "message": "Seçili katmanları 10px kaydır",
+    "description": "Keyboard shortcut description."
+  },
+  "captureStudio": {
+    "message": "WideSnap",
+    "description": "Editor toolbar brand title."
+  },
+  "toolPalette": { "message": "İşaretleme araçları", "description": "Accessible name for the editor tool palette." },
+  "toolGroupEdit": { "message": "Seç ve düzenle", "description": "Editor tool palette group label." },
+  "toolGroupAnnotate": { "message": "İşaretle", "description": "Editor tool palette group label." },
+  "toolGroupPrivacy": { "message": "Vurgula ve gizle", "description": "Editor tool palette group label." },
+  "quickSettings": { "message": "Hızlı ayarlar", "description": "Title for contextual annotation defaults." },
+  "drawingSettings": { "message": "Çizim ayarları", "description": "Accessible name for drawing tool settings." },
+  "shapeSettings": { "message": "Şekil ayarları", "description": "Accessible name for shape tool settings." },
+  "textSettings": { "message": "Metin ayarları", "description": "Accessible name for text tool settings." },
+  "highlightSettings": { "message": "Vurgu ayarları", "description": "Accessible name for highlight tool settings." },
+  "blurSettings": { "message": "Bulanıklık ayarları", "description": "Accessible name for blur tool settings." },
+  "markerSettings": { "message": "İşaretçi ayarları", "description": "Accessible name for marker tool settings." },
+  "measureSettings": { "message": "Ölçüm ayarları", "description": "Accessible name for measure tool settings." },
+  "quickColors": { "message": "Hızlı renkler", "description": "Accessible name for quick color choices." },
+  "toolSelect": {
+    "message": "Seç",
+    "description": "Editor select tool label."
+  },
+  "toolCrop": {
+    "message": "Kırp",
+    "description": "Editor crop tool label."
+  },
+  "toolDraw": {
+    "message": "Çiz",
+    "description": "Editor freehand draw tool label."
+  },
+  "toolArrow": {
+    "message": "Ok",
+    "description": "Editor arrow tool label."
+  },
+  "toolRectangle": {
+    "message": "Dikdörtgen",
+    "description": "Editor rectangle tool label."
+  },
+  "toolEllipse": {
+    "message": "Elips",
+    "description": "Editor ellipse tool label."
+  },
+  "toolText": {
+    "message": "Metin",
+    "description": "Editor text tool label."
+  },
+  "toolHighlight": {
+    "message": "Vurgu",
+    "description": "Editor highlight tool label."
+  },
+  "toolBlur": {
+    "message": "Bulanıklık",
+    "description": "Editor blur tool label."
+  },
+  "toolNumberLabel": {
+    "message": "Numara Etiketi",
+    "description": "Editor number label tool label."
+  },
+  "toolMeasure": {
+    "message": "Ölçüm",
+    "description": "Editor measure tool label."
+  },
+  "toolbarRestoringSubtitle": {
+    "message": "Yakalama açılıyor ve tuval hazırlanıyor.",
+    "description": "Editor toolbar subtitle while restoring a capture."
+  },
+  "toolbarEmptySubtitle": {
+    "message": "İşaretleme, kopyalama ve dışa aktarmaya başlamak için bir yakalama yükleyin.",
+    "description": "Editor toolbar subtitle when no capture is loaded."
+  },
+  "undo": {
+    "message": "Geri al",
+    "description": "Undo action label."
+  },
+  "redo": {
+    "message": "Yinele",
+    "description": "Redo action label."
+  },
+  "keyboardShortcuts": {
+    "message": "Klavye kısayolları (?)",
+    "description": "Tooltip for keyboard shortcuts button."
+  },
+  "openKeyboardShortcuts": {
+    "message": "Klavye kısayollarını aç",
+    "description": "Accessible label for keyboard shortcuts button."
+  },
+  "copyToClipboard": {
+    "message": "Panoya kopyala",
+    "description": "Copy action label."
+  },
+  "export": {
+    "message": "Dışa aktar",
+    "description": "Export action label."
+  },
+  "fit": {
+    "message": "Sığdır",
+    "description": "Status bar fit view action."
+  },
+  "focus": {
+    "message": "Odaklan",
+    "description": "Status bar focus selection action."
+  },
+  "zoomOut": {
+    "message": "Uzaklaştır",
+    "description": "Accessible label for zoom out action."
+  },
+  "zoomIn": {
+    "message": "Yakınlaştır",
+    "description": "Accessible label for zoom in action."
+  },
+  "resetDraft": {
+    "message": "Taslağı Sıfırla",
+    "description": "Status bar draft reset action."
+  },
+  "selectedLayers": {
+    "message": "Seçili: $COUNT$ katman",
+    "description": "Status bar multi-selection label.",
+    "placeholders": {
+      "count": { "content": "$1", "example": "3" }
+    }
+  },
+  "selectedLayer": {
+    "message": "Seçili: $LAYER$",
+    "description": "Status bar selected layer label.",
+    "placeholders": {
+      "layer": { "content": "$1", "example": "Rectangle" }
+    }
+  },
+  "statusHintNoImage": {
+    "message": "Düzenleme denetimlerini etkinleştirmek için bir ekran görüntüsü yakalayın veya yeniden açın.",
+    "description": "Status bar hint when no capture is loaded."
+  },
+  "statusHintCrop": {
+    "message": "Kırpmayı çerçevelemek için sürükleyin · Uygulamak için Enter · İptal için Esc",
+    "description": "Status bar hint for crop mode."
+  },
+  "statusHintText": {
+    "message": "Metin eklemek için tıklayın · Düzenlemek için mevcut metne çift tıklayın",
+    "description": "Status bar hint for text mode."
+  },
+  "statusHintLine": {
+    "message": "Çizmek için sürükleyin · Açıları 45° adımlara kilitlemek için Shift'i basılı tutun",
+    "description": "Status bar hint for arrow and measure tools."
+  },
+  "statusHintRectangle": {
+    "message": "Çizmek için sürükleyin · Tam kare için Shift'i basılı tutun",
+    "description": "Status bar hint for rectangle tool."
+  },
+  "statusHintEllipse": {
+    "message": "Çizmek için sürükleyin · Tam daire için Shift'i basılı tutun",
+    "description": "Status bar hint for ellipse tool."
+  },
+  "statusHintSelectMany": {
+    "message": "Ctrl/Cmd+A görünür katmanları seçer · Ctrl/Cmd+C seçimi kopyalar · Ctrl/Cmd+D çoğaltır · Delete kaldırır",
+    "description": "Status bar hint for multi-selection."
+  },
+  "statusHintSelectLayer": {
+    "message": "Katmanlar panelinde oklarla gezinin · Ctrl/Cmd+A görünür katmanları seçer · Ctrl/Cmd+C kopyalar · Ctrl/Cmd+V yapıştırır",
+    "description": "Status bar hint for selected layer."
+  },
+  "statusHintSelect": {
+    "message": "Bir katmana tıklayın veya seçim çerçevesi için sürükleyin · Ctrl/Cmd+A görünür katmanları seçer · Kaydırmak için Space+Sürükle",
+    "description": "Status bar hint for select mode."
+  },
+  "statusHintDefault": {
+    "message": "Yakınlaştırmak için Ctrl/Cmd+Kaydırma · Kaydırmak için Space+Sürükle",
+    "description": "Default status bar hint."
+  },
+  "savingDraft": {
+    "message": "Taslak kaydediliyor",
+    "description": "Draft save status label."
+  },
+  "draftSaveFailed": {
+    "message": "Taslak kaydedilemedi",
+    "description": "Draft save error status label."
+  },
+  "draftSaved": {
+    "message": "Taslak kaydedildi",
+    "description": "Draft saved status label."
+  },
+  "draftSavedAt": {
+    "message": "Taslak kaydedildi $TIME$",
+    "description": "Draft saved status with time.",
+    "placeholders": {
+      "time": { "content": "$1", "example": "10:30 AM" }
+    }
+  },
+  "selectionMulti": {
+    "message": "Çoklu Seçim",
+    "description": "Canvas selection HUD kicker for multiple selected layers."
+  },
+  "selectedLayerKicker": {
+    "message": "Seçili Katman",
+    "description": "Canvas selection HUD kicker for one selected layer."
+  },
+  "selectionMultiCopy": {
+    "message": "Seçimi taşımak için herhangi bir seçili katmanı sürükleyin · Ctrl/Cmd+C seçimi kopyalar · Ctrl/Cmd+A görünür katmanları seçer",
+    "description": "Canvas HUD help for multiple selected layers."
+  },
+  "selectionLayerCopy": {
+    "message": "Katmanlar panelinde oklarla gezinin · Ctrl/Cmd+A görünür katmanları seçer · Ctrl/Cmd+C kopyalar · Ctrl/Cmd+V yapıştırır",
+    "description": "Canvas HUD help for one selected layer."
+  },
+  "cropMode": {
+    "message": "Kırpma Modu",
+    "description": "Canvas crop mode guide kicker."
+  },
+  "cropGuideCopy": {
+    "message": "Daha dar bir kadraj için sürükleyin. Kırpma çizildikten sonra uygulamak için Enter'a, iptal için Esc'e basın.",
+    "description": "Canvas crop guide copy."
+  },
+  "applyCrop": {
+    "message": "Kırpmayı Uygula",
+    "description": "Apply crop button label."
+  },
+  "layers": {
+    "message": "Katmanlar",
+    "description": "Layer panel title."
+  },
+  "layerPanelLockedSubtitle": {
+    "message": "Yığın araçlarını ve katman düzenlemeyi açmak için bir yakalama yükleyin.",
+    "description": "Layer panel subtitle when no capture is loaded."
+  },
+  "layerPanelSubtitle": {
+    "message": "İşaretlemelerinizi yeniden sıralayın ve yönetin",
+    "description": "Layer panel subtitle when a capture is loaded."
+  },
+  "selectAll": {
+    "message": "Tümünü Seç",
+    "description": "Layer panel select all action."
+  },
+  "deselectAll": {
+    "message": "Tüm Seçimi Kaldır",
+    "description": "Layer panel deselect all action."
+  },
+  "clear": {
+    "message": "Temizle",
+    "description": "Layer panel clear selection action."
+  },
+  "noCaptureLoaded": {
+    "message": "Yüklü yakalama yok",
+    "description": "Layer panel empty title."
+  },
+  "layerPanelNoCaptureCopy": {
+    "message": "İşaretleme katmanları oluşturmaya ve burada yönetmeye başlamak için bir ekran görüntüsü yakalayın veya yeniden açın.",
+    "description": "Layer panel empty copy when no capture is loaded."
+  },
+  "noLayersYet": {
+    "message": "Henüz katman yok",
+    "description": "Layer panel empty title when no layers exist."
+  },
+  "layerPanelNoLayersCopy": {
+    "message": "Yığınınızı burada oluşturmak için çizin, yazın, bulanıklaştırın veya vurgulayın.",
+    "description": "Layer panel empty copy when no layers exist."
+  },
+  "visibleCount": {
+    "message": "$COUNT$ görünür",
+    "description": "Visible layer count.",
+    "placeholders": { "count": { "content": "$1", "example": "3" } }
+  },
+  "lockedCount": {
+    "message": "$COUNT$ kilitli",
+    "description": "Locked layer count.",
+    "placeholders": { "count": { "content": "$1", "example": "2" } }
+  },
+  "hideLayer": {
+    "message": "Katmanı gizle",
+    "description": "Layer visibility action label."
+  },
+  "showLayer": {
+    "message": "Katmanı göster",
+    "description": "Layer visibility action label."
+  },
+  "lockLayer": {
+    "message": "Katmanı kilitle",
+    "description": "Layer lock action label."
+  },
+  "unlockLayer": {
+    "message": "Katman kilidini aç",
+    "description": "Layer unlock action label."
+  },
+  "delete": {
+    "message": "Sil",
+    "description": "Delete action label."
+  },
+  "deleteLayer": {
+    "message": "Katmanı sil",
+    "description": "Delete layer action label."
+  },
+  "layerStateVisible": {
+    "message": "Görünür",
+    "description": "Layer metadata state for visible layers."
+  },
+  "layerStateHidden": {
+    "message": "Gizli",
+    "description": "Layer metadata state for hidden layers."
+  },
+  "layerStateLocked": {
+    "message": "Kilitli",
+    "description": "Layer metadata state for locked layers."
+  },
+  "layerStateEditable": {
+    "message": "Düzenlenebilir",
+    "description": "Layer metadata state for unlocked layers."
+  },
+  "layerFallbackText": {
+    "message": "Metin",
+    "description": "Fallback title for a text annotation layer."
+  },
+  "layerTitleMarker": {
+    "message": "İşaretçi $NUMBER$",
+    "description": "Default title for a numbered marker layer.",
+    "placeholders": {
+      "number": { "content": "$1", "example": "3" }
+    }
+  },
+  "layerTitleMeasurement": {
+    "message": "Ölçüm $ORDER$",
+    "description": "Default title for a measurement layer.",
+    "placeholders": {
+      "order": { "content": "$1", "example": "2" }
+    }
+  },
+  "layerTitleFreehand": {
+    "message": "Serbest Çizim $ORDER$",
+    "description": "Default title for a freehand layer.",
+    "placeholders": {
+      "order": { "content": "$1", "example": "2" }
+    }
+  },
+  "layerTitleHighlight": {
+    "message": "Vurgu $ORDER$",
+    "description": "Default title for a highlight layer.",
+    "placeholders": {
+      "order": { "content": "$1", "example": "2" }
+    }
+  },
+  "layerTitleGeneric": {
+    "message": "$TYPE$ $ORDER$",
+    "description": "Default title for a generic annotation layer.",
+    "placeholders": {
+      "type": { "content": "$1", "example": "Rectangle" },
+      "order": { "content": "$2", "example": "2" }
+    }
+  },
+  "layerTypeArrow": {
+    "message": "Ok",
+    "description": "Layer type label."
+  },
+  "layerTypeBlur": {
+    "message": "Bulanıklık",
+    "description": "Layer type label."
+  },
+  "layerTypeEllipse": {
+    "message": "Elips",
+    "description": "Layer type label."
+  },
+  "layerTypeFreehand": {
+    "message": "Serbest Çizim",
+    "description": "Layer type label."
+  },
+  "layerTypeHighlight": {
+    "message": "Vurgu",
+    "description": "Layer type label."
+  },
+  "layerTypeMeasure": {
+    "message": "Ölçüm",
+    "description": "Layer type label."
+  },
+  "layerTypeNumberLabel": {
+    "message": "İşaretçi",
+    "description": "Layer type label."
+  },
+  "layerTypeRectangle": {
+    "message": "Dikdörtgen",
+    "description": "Layer type label."
+  },
+  "layerTypeText": {
+    "message": "Metin",
+    "description": "Layer type label."
+  },
+  "inspectorEmptySubtitle": {
+    "message": "Katman araçlarını açmak için bir yakalama yükleyin.",
+    "description": "Layer inspector subtitle when no capture is loaded."
+  },
+  "inspectorEmptyCopy": {
+    "message": "Bir ekran görüntüsü yüklendiğinde, bir işaretleme seçmek geometri, metin ve stil denetimlerini burada gösterir.",
+    "description": "Layer inspector empty copy."
+  },
+  "inspectorPickLayerSubtitle": {
+    "message": "Ayrıntılarını düzenlemek için bir katman seçin.",
+    "description": "Layer inspector subtitle when no layer is selected."
+  },
+  "inspectorPickLayerCopy": {
+    "message": "Metni, geometriyi ve görsel stili burada düzenlemek için tuvalden veya yığından herhangi bir işaretleme seçin.",
+    "description": "Layer inspector no-selection copy."
+  },
+  "duplicate": {
+    "message": "Çoğalt",
+    "description": "Duplicate action label."
+  },
+  "duplicateSelection": {
+    "message": "Seçimi çoğalt",
+    "description": "Duplicate selection action label."
+  },
+  "deleteSelection": {
+    "message": "Seçimi sil",
+    "description": "Delete selection action label."
+  },
+  "fillMode": {
+    "message": "Dolgu Modu",
+    "description": "Layer inspector fill mode label."
+  },
+  "inspector": {
+    "message": "Denetçi",
+    "description": "Title of the layer inspector panel."
+  },
+  "layersSelected": {
+    "message": "$COUNT$ katman seçildi",
+    "description": "Subtitle when multiple layers are selected.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "somethingWentWrong": {
+    "message": "Bir şeyler ters gitti",
+    "description": "Error boundary title."
+  },
+  "reloadEditor": {
+    "message": "Editörü Yeniden Yükle",
+    "description": "Button to reload the editor after an error."
+  },
+  "switchToLight": {
+    "message": "Açık temaya geç",
+    "description": "Tooltip for switching from dark theme to light theme."
+  },
+  "switchToDark": {
+    "message": "Koyu temaya geç",
+    "description": "Tooltip for switching from light theme to dark theme."
+  },
+  "switchToLightTheme": {
+    "message": "Açık temaya geç",
+    "description": "Accessible label for switching from dark theme to light theme."
+  },
+  "switchToDarkTheme": {
+    "message": "Koyu temaya geç",
+    "description": "Accessible label for switching from light theme to dark theme."
+  },
+  "lightMode": {
+    "message": "Açık mod",
+    "description": "Tooltip for the editor theme button when light mode will be selected."
+  },
+  "darkMode": {
+    "message": "Koyu mod",
+    "description": "Tooltip for the editor theme button when dark mode will be selected."
+  },
+  "duplicateShort": {
+    "message": "Çoğ",
+    "description": "Short duplicate button label in compact inspector controls."
+  },
+  "deleteShort": {
+    "message": "Sil",
+    "description": "Short delete button label in compact inspector controls."
+  },
+  "layerSettings": {
+    "message": "$LAYER$ ayarları",
+    "description": "Layer inspector subtitle for one selected layer.",
+    "placeholders": {
+      "layer": {
+        "content": "$1",
+        "example": "Rectangle"
+      }
+    }
+  },
+  "layerName": {
+    "message": "Katman Adı",
+    "description": "Layer inspector field label for the layer name."
+  },
+  "copy": {
+    "message": "Metin",
+    "description": "Layer inspector text copy field label."
+  },
+  "positionX": {
+    "message": "X",
+    "description": "Layer inspector X coordinate field label."
+  },
+  "positionY": {
+    "message": "Y",
+    "description": "Layer inspector Y coordinate field label."
+  },
+  "width": {
+    "message": "Genişlik",
+    "description": "Layer inspector width field label."
+  },
+  "height": {
+    "message": "Yükseklik",
+    "description": "Layer inspector height field label."
+  },
+  "angle": {
+    "message": "Açı",
+    "description": "Layer inspector rotation field label."
+  },
+  "degrees": {
+    "message": "derece",
+    "description": "Layer inspector rotation unit."
+  },
+  "radiusX": {
+    "message": "Yarıçap X",
+    "description": "Layer inspector horizontal radius field label."
+  },
+  "radiusY": {
+    "message": "Yarıçap Y",
+    "description": "Layer inspector vertical radius field label."
+  },
+  "textColor": {
+    "message": "Metin Rengi",
+    "description": "Layer inspector text color field label."
+  },
+  "stroke": {
+    "message": "Kenar",
+    "description": "Layer inspector stroke color field label."
+  },
+  "tint": {
+    "message": "Renk Tonu",
+    "description": "Layer inspector highlight tint field label."
+  },
+  "fill": {
+    "message": "Dolgu",
+    "description": "Layer inspector fill color field label."
+  },
+  "fillModeOutline": {
+    "message": "Dış Çizgi",
+    "description": "Layer inspector outline fill mode label."
+  },
+  "fillModeSoft": {
+    "message": "Yumuşak",
+    "description": "Layer inspector soft fill mode label."
+  },
+  "fillModeSolid": {
+    "message": "Dolu",
+    "description": "Layer inspector solid fill mode label."
+  },
+  "softFillActive": {
+    "message": "Yumuşak dolgu etkin",
+    "description": "Layer inspector note for soft fill mode."
+  },
+  "outlineOnly": {
+    "message": "Yalnızca dış çizgi",
+    "description": "Layer inspector note for transparent fill mode."
+  },
+  "strokeWidth": {
+    "message": "Kenar Kalınlığı",
+    "description": "Layer inspector stroke-width field label."
+  },
+  "textSize": {
+    "message": "Metin Boyutu",
+    "description": "Layer inspector text-size field label."
+  },
+  "opacity": {
+    "message": "Saydamlık",
+    "description": "Layer inspector opacity field label."
+  },
+  "intensity": {
+    "message": "Yoğunluk",
+    "description": "Layer inspector blur intensity field label."
+  },
+  "markerNumber": {
+    "message": "İşaretçi Numarası",
+    "description": "Layer inspector marker number field label."
+  },
+  "markerSize": {
+    "message": "İşaretçi Boyutu",
+    "description": "Layer inspector number-label size field label."
+  },
+  "regionSelection": {
+    "message": "Bölge seçimi",
+    "description": "Accessible label for the region selector overlay."
+  },
+  "captureCountdown": {
+    "message": "Yakalama $SECONDS$ saniye sonra başlayacak.",
+    "description": "Ekran görüntüsü başlamadan önce erişilebilir geri sayım duyurusu.",
+    "placeholders": {
+      "seconds": { "content": "$1", "example": "3" }
+    }
+  },
+  "captureCountdownOne": {
+    "message": "Yakalama 1 saniye sonra başlayacak.",
+    "description": "Ekran görüntüsü başlamadan önce erişilebilir tekil geri sayım duyurusu."
+  },
+  "commandCaptureFullPage": {
+    "message": "Tam sayfayı yakala",
+    "description": "Description for the full page capture keyboard shortcut."
+  },
+  "commandCaptureVisibleArea": {
+    "message": "Görünen alanı yakala",
+    "description": "Description for the visible area capture keyboard shortcut."
+  },
+  "commandCaptureRegion": {
+    "message": "Bölgeyi yakala",
+    "description": "Description for the region capture keyboard shortcut."
+  },
+  "editorEmptyDefaultKicker": {
+    "message": "Kayıtlı yakalama yok",
+    "description": "Kicker shown in the editor when no capture is loaded."
+  },
+  "editorEmptyDefaultTitle": {
+    "message": "Uzantı açılır penceresinden başlayın veya son bir öğeyi yeniden açın.",
+    "description": "Title shown in the editor when no capture is loaded."
+  },
+  "editorEmptyDefaultCopy": {
+    "message": "Bir ekran görüntüsü yüklendiğinde, notlandırma araçları, dışa aktarma ve kopyalama işlemleri burada kullanışlı hale gelir.",
+    "description": "Body copy shown in the editor when no capture is loaded."
+  },
+  "editorEmptyRestoreFailedKicker": {
+    "message": "Geri yükleme başarısız",
+    "description": "Kicker shown when a capture could not be restored."
+  },
+  "editorEmptyRestoreFailedTitle": {
+    "message": "Bu yakalama düzgün şekilde yeniden açılamadı.",
+    "description": "Title shown when a capture could not be restored."
+  },
+  "editorEmptyRestoreFailedCopy": {
+    "message": "Öğeyi Son Yakalamalar'dan yeniden açmayı deneyin veya açılır pencereden yeni bir yakalama oluşturun.",
+    "description": "Body copy shown when a capture could not be restored."
+  },
+  "editorEmptyCaptureUnavailableKicker": {
+    "message": "Yakalama kullanılamıyor",
+    "description": "Kicker shown when a recent item no longer has image data."
+  },
+  "editorEmptyCaptureUnavailableTitle": {
+    "message": "Bu son öğenin artık görüntü verisi yok.",
+    "description": "Title shown when a recent item no longer has image data."
+  },
+  "editorEmptyCaptureUnavailableCopy": {
+    "message": "Açılır pencereyi açın ve sayfayı yeniden yakalayın veya depolanan görüntüsü hâlâ bulunan başka bir son öğeyi yeniden açın.",
+    "description": "Body copy shown when a recent item no longer has image data."
+  },
+  "editorEmptySessionExpiredKicker": {
+    "message": "Oturum süresi doldu",
+    "description": "Kicker shown when the editor tab lost its temporary capture payload."
+  },
+  "editorEmptySessionExpiredTitle": {
+    "message": "Bu düzenleyici sekmesi geçici yakalama verisini kaybetti.",
+    "description": "Title shown when the editor tab lost its temporary capture payload."
+  },
+  "editorEmptySessionExpiredCopy": {
+    "message": "Geçici oturumlar kısa ömürlüdür. Kaydedilmiş bir geçmiş öğesini yeniden açın veya sayfayı açılır pencereden yeniden yakalayın.",
+    "description": "Body copy shown when the editor tab lost its temporary capture payload."
+  },
+  "editorEmptyOpeningCaptureKicker": {
+    "message": "Yakalama açılıyor",
+    "description": "Kicker shown while a capture is being prepared for editing."
+  },
+  "editorEmptyOpeningCaptureTitle": {
+    "message": "Ekran görüntüsü düzenleme için hazırlanıyor.",
+    "description": "Title shown while a capture is being prepared for editing."
+  },
+  "editorEmptyOpeningCaptureCopy": {
+    "message": "Büyük veya tam sayfa yakalamalarının düzenleyicide geri yüklenmesi biraz zaman alabilir.",
+    "description": "Body copy shown while a capture is being prepared for editing."
+  },
+  "captureSuccessFullPage": {
+    "message": "Tam sayfa yakalaması düzenleyicide açıldı.",
+    "description": "Capture feedback message shown after a successful full-page capture."
+  },
+  "captureSuccessRegion": {
+    "message": "Bölge yakalaması düzenleyicide açıldı.",
+    "description": "Capture feedback message shown after a successful region capture."
+  },
+  "captureSuccessVisibleArea": {
+    "message": "Görünür alan yakalaması düzenleyicide açıldı.",
+    "description": "Capture feedback message shown after a successful visible-area capture."
+  },
+  "captureFailed": {
+    "message": "Yakalama başarısız oldu. Lütfen tekrar deneyin.",
+    "description": "Fallback capture feedback message when capture fails for an unknown reason."
+  },
+  "captureFinishVideoStart": { "message": "Ekran görüntüsü yakalamadan önce etkin video başlatma işlemini tamamlayın.", "description": "UI message." },
+  "captureAlreadyActive": { "message": "Bir ekran görüntüsü yakalaması zaten etkin.", "description": "UI message." },
+  "captureFinishVideoRecording": { "message": "Ekran görüntüsü yakalamadan önce etkin video kaydını tamamlayın.", "description": "UI message." },
+  "captureFinishVideoRegionSelection": { "message": "Ekran görüntüsü yakalamadan önce etkin video bölgesi seçimini tamamlayın.", "description": "UI message." },
+  "captureUnavailableFullPage": { "message": "Tam sayfa yakalama bu sekmede kullanılamıyor.", "description": "UI message." },
+  "captureUnavailableVisibleArea": { "message": "Görünür alan yakalama bu sekmede kullanılamıyor.", "description": "UI message." },
+  "captureUnavailableRegion": { "message": "Bölge yakalama bu sekmede kullanılamıyor.", "description": "UI message." },
+  "captureSupportExtensionVisibleOnly": { "message": "Uzantı ve gömülü görüntüleyici sayfaları yalnızca görünür alan yakalamayı destekler.", "description": "UI message." },
+  "captureSupportBrowserVisibleOnly": { "message": "Tarayıcı tarafından denetlenen sayfalar yalnızca görünür alan yakalamayı destekler.", "description": "UI message." },
+  "captureFallbackVisibleArea": { "message": "Tam sayfa yerine görünür alan yakalandı.", "description": "UI message." },
+  "captureFallbackNoScrollMetadataDetail": { "message": "Sayfa kaydırma bilgilerini sunmadığı için mevcut görünüm alanı yakalandı.", "description": "UI message." },
+  "captureVisibleNoExtraContentDetail": { "message": "Sayfada kaydırılabilir ek içerik olmadığı için mevcut görünüm alanı yakalandı.", "description": "UI message." },
+  "captureFallbackBlockedPageDetail": { "message": "Bu sayfa kaydırma yardımcısını engellediği için yalnızca mevcut görünüm alanı yakalandı.", "description": "UI message." },
+  "captureEditorNotOpenedDetail": { "message": "Bu deneme için düzenleyici açılamadı.", "description": "UI message." },
+  "videoRecordingNotStartedDetail": { "message": "Video kaydı başlatılamadı.", "description": "UI message." },
+  "videoRegionSelectionNotStartedDetail": { "message": "Video bölgesi seçimi başlatılamadı.", "description": "UI message." },
+  "videoNoRecordingSavedDetail": { "message": "Bu deneme için video kaydedilmedi.", "description": "UI message." },
+  "videoControlFailedDetail": { "message": "Video kaydı denetimi tamamlanamadı.", "description": "UI message." },
+  "videoRecoveryRetainedDetail": { "message": "Kurtarma yeniden denenebilsin diye kayıt oturumu korundu.", "description": "UI message." },
+  "videoSavedRetryDetail": { "message": "Kayıt yerel olarak saklanmaya devam ediyor. Yeniden denemek için WideSnap'i tekrar açın.", "description": "UI message." },
+  "draftAlreadyUpToDate": { "message": "Taslak zaten güncel", "description": "UI message." },
+  "copiedToClipboard": { "message": "Panoya kopyalandı!", "description": "UI message." },
+  "copyFailed": { "message": "Kopyalama başarısız", "description": "UI message." },
+  "resetDraftFailed": { "message": "Taslak sıfırlanamadı. Lütfen tekrar deneyin.", "description": "UI message." },
+  "resetDraftConfirmTitle": { "message": "Bu taslak sıfırlansın mı?", "description": "UI message." },
+  "resetDraftConfirmDescription": { "message": "Kaydedilmiş düzenlemeler kaldırılacak ve özgün yakalama geri yüklenecek. Bu işlem geri alınamaz.", "description": "UI message." },
+  "resettingDraft": { "message": "Sıfırlanıyor…", "description": "UI message." },
+  "exportFailed": { "message": "Dışa aktarma başarısız. Lütfen tekrar deneyin.", "description": "UI message." },
+  "defaultText": { "message": "Metin", "description": "UI message." },
+  "layerMovedUp": { "message": "Katman yukarı taşındı", "description": "UI message." },
+  "layerMovedDown": { "message": "Katman aşağı taşındı", "description": "UI message." },
+  "statusLayerCountOne": { "message": "$COUNT$ katman", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "statusLayerCountOther": { "message": "$COUNT$ katman", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "zoom": { "message": "Yakınlaştırma", "description": "UI message." },
+  "toolbarLoadedSubtitleOne": { "message": "$COUNT$ işaretleme · $TOOL$ aracı etkin", "description": "UI message.", "placeholders": { "count": { "content": "$1" }, "tool": { "content": "$2" } } },
+  "toolbarLoadedSubtitleOther": { "message": "$COUNT$ işaretleme · $TOOL$ aracı etkin", "description": "UI message.", "placeholders": { "count": { "content": "$1" }, "tool": { "content": "$2" } } },
+  "invalidExportFilename": { "message": "Dışa aktarmadan önce geçerli bir dosya adı girin.", "description": "UI message." },
+  "exportCanvasFailed": { "message": "Dışa aktarma tuvali oluşturulamadı", "description": "UI message." },
+  "exportBlobFailed": { "message": "Dışa aktarma dosyası oluşturulamadı", "description": "UI message." },
+  "downloadNotCreated": { "message": "Chrome indirmeyi başlatmadı.", "description": "UI message." },
+  "downloadBlocked": { "message": "Chrome indirmeyi engelledi.", "description": "UI message." },
+  "downloadInterrupted": { "message": "İndirme tamamlanmadı. Lütfen tekrar deneyin.", "description": "UI message." },
+  "downloadUnverified": { "message": "İndirme başladı ancak tamamlandığı doğrulanamadı. Tekrar denemeden önce tarayıcı indirmelerinizi kontrol edin.", "description": "UI message." },
+  "exportFailedWithReason": { "message": "Dışa aktarma başarısız: $REASON$", "description": "UI message.", "placeholders": { "reason": { "content": "$1" } } },
+  "exportPresetRawLabel": { "message": "Ham", "description": "UI message." },
+  "exportPresetRawKicker": { "message": "Birebir", "description": "UI message." },
+  "exportPresetRawDescription": { "message": "Çerçeve yok. Yalnızca temiz tuvale ihtiyaç duyduğunuzda idealdir.", "description": "UI message." },
+  "exportPresetSocialLabel": { "message": "Sosyal Kart", "description": "UI message." },
+  "exportPresetSocialKicker": { "message": "Paylaş", "description": "UI message." },
+  "exportPresetSocialDescription": { "message": "Özenli gönderiler için dengeli boşluklu sıcak stüdyo arka planı.", "description": "UI message." },
+  "exportPresetReviewLabel": { "message": "İnceleme Sayfası", "description": "UI message." },
+  "exportPresetReviewKicker": { "message": "İncele", "description": "UI message." },
+  "exportPresetReviewDescription": { "message": "Daha sakin geri bildirim ve teslim için kâğıt tarzı çerçeve.", "description": "UI message." },
+  "exportPresetSpotlightLabel": { "message": "Spot Işığı", "description": "UI message." },
+  "exportPresetSpotlightKicker": { "message": "Vitrin", "description": "UI message." },
+  "exportPresetSpotlightDescription": { "message": "Pazarlama tarzı ekran görüntüleri için yüksek kontrastlı radyal sahne.", "description": "UI message." },
+  "originalCaptureNotFound": { "message": "Özgün yakalama bulunamadı", "description": "UI message." },
+  "originalCaptureRestoreFailed": { "message": "Özgün yakalama geri yüklenemedi", "description": "UI message." },
+  "draftDiscarded": { "message": "Taslak atıldı", "description": "UI message." },
+  "draftDiscardFailed": { "message": "Taslak atılamadı", "description": "UI message." },
+  "layerCopied": { "message": "Katman kopyalandı", "description": "UI message." },
+  "layersCopied": { "message": "$COUNT$ katman kopyalandı", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "layerCut": { "message": "Katman kesildi", "description": "UI message." },
+  "layersCut": { "message": "$COUNT$ katman kesildi", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "layerPasted": { "message": "Katman yapıştırıldı", "description": "UI message." },
+  "layersPasted": { "message": "$COUNT$ katman yapıştırıldı", "description": "UI message.", "placeholders": { "count": { "content": "$1" } } },
+  "deleteCaptureFailed": { "message": "Yakalama kaldırılamadı. Lütfen tekrar deneyin.", "description": "UI message." },
+  "captureRemovedFromHistory": { "message": "$TITLE$ geçmişten kaldırıldı.", "description": "UI message.", "placeholders": { "title": { "content": "$1" } } },
+  "screenshot": { "message": "Ekran görüntüsü", "description": "UI message." },
+  "draftReadyToResume": { "message": "Taslak devam etmeye hazır", "description": "UI message." },
+  "draft": { "message": "Taslak", "description": "UI message." },
+  "untitledCapture": { "message": "Başlıksız yakalama", "description": "UI message." },
+  "confirmRemoval": { "message": "Kaldırmayı onayla", "description": "UI message." },
+  "confirmRemovalHint": { "message": "Bu yakalamayı kaldırmak için 5 saniye içinde onay işaretine tekrar tıklayın.", "description": "UI message." },
+  "clearRecentFailed": { "message": "Son yakalamalar temizlenemedi. Lütfen tekrar deneyin.", "description": "UI message." },
+  "savingPreferences": { "message": "Tercihler kaydediliyor…", "description": "UI message." },
+  "preferenceSaveFailed": { "message": "Tercihler kaydedilemedi.", "description": "UI message." },
+  "retry": { "message": "Tekrar dene", "description": "UI message." },
+  "clearRecentConfirmTitle": { "message": "Son yakalamalar temizlensin mi?", "description": "UI message." },
+  "clearRecentConfirmDescription": { "message": "Yakalama sayısı: $CAPTURES$. Taslak sayısı: $DRAFTS$. Bu kayıtlı içerik kalıcı olarak kaldırılacak.", "description": "UI message.", "placeholders": { "captures": { "content": "$1" }, "drafts": { "content": "$2" } } },
+  "clearRecentConfirmAction": { "message": "Yakalamaları temizle", "description": "UI message." },
+  "clearingRecentCaptures": { "message": "Temizleniyor…", "description": "UI message." },
+  "exportStageImageFailed": { "message": "Dışa aktarma için sahne görüntüsü yüklenemedi", "description": "UI message." },
+  "editorImageLoadFailed": { "message": "Düzenleyici görüntüsü yüklenemedi", "description": "UI message." },
+  "imageLoadFailed": { "message": "Görüntü yüklenemedi", "description": "UI message." },
+  "cropImageLoadFailed": { "message": "Kırpma için görüntü yüklenemedi", "description": "UI message." },
+  "cropCanvasFailed": { "message": "Kırpma tuvali oluşturulamadı", "description": "UI message." },
+  "applyingCrop": { "message": "Uygulanıyor…", "description": "UI message." },
+  "cropFailed": { "message": "Kırpma uygulanamadı. Lütfen tekrar deneyin.", "description": "UI message." },
+  "canvasWorkspace": { "message": "Ekran görüntüsü tuvali", "description": "UI message." },
+  "videoCapture": { "message": "Video kaydet", "description": "UI message." },
+  "videoCaptureDesc": { "message": "Bu sekmeyi yerel WebM olarak kaydet", "description": "UI message." },
+  "videoQuality": { "message": "Kalite", "description": "UI message." },
+  "videoQuality480": { "message": "480p · Küçük dosya", "description": "UI message." },
+  "videoQuality720": { "message": "720p · Dengeli", "description": "UI message." },
+  "videoQuality1080": { "message": "1080p · Yüksek kalite", "description": "UI message." },
+  "videoIncludeAudio": { "message": "Sekme sesini ekle", "description": "UI message." },
+  "videoRecordingDisclosureTitle": { "message": "Bu sekme kaydedilsin mi?", "description": "UI message." },
+  "videoRecordingDisclosure": { "message": "WideSnap bu sekmenin görünür içeriğini ve seçilirse sesini kaydeder. WebM video yalnızca bu cihazda kalır; siz daha önce silmezseniz WideSnap videoyu 24 saat sonra otomatik olarak siler.", "description": "UI message." },
+  "videoRecordingContinue": { "message": "İzin ver ve kaydet", "description": "UI message." },
+  "videoStarting": { "message": "Başlatılıyor…", "description": "UI message." },
+  "videoStartingHint": { "message": "Chrome'un kaydı başlatması bekleniyor. Kaydediliyor yazana kadar bu popup'ı açık tutun.", "description": "UI message." },
+  "videoRecording": { "message": "Video kaydı", "description": "UI message." },
+  "videoRecordingLive": { "message": "Kaydediliyor", "description": "UI message." },
+  "videoPaused": { "message": "Duraklatıldı", "description": "UI message." },
+  "videoFinalizing": { "message": "Video kaydediliyor…", "description": "UI message." },
+  "videoFinalizingHint": { "message": "Kayıt tamamlanıyor ve video editörü açılıyor.", "description": "UI message." },
+  "videoPause": { "message": "Duraklat", "description": "UI message." },
+  "videoResume": { "message": "Devam et", "description": "UI message." },
+  "videoStop": { "message": "Kaydı bitir", "description": "UI message." },
+  "videoRecordingTab": { "message": "Etkin sekme", "description": "UI message." },
+  "videoRecordingSelectedArea": { "message": "Seçili alan", "description": "UI message." },
+  "videoActionFailed": { "message": "Video işlemi tamamlanamadı.", "description": "UI message." },
+  "videoPermissionDenied": { "message": "Video kaydı izni verilmedi.", "description": "UI message." },
+  "videoResultTitle": { "message": "Videon hazır", "description": "UI message." },
+  "videoResultIntro": { "message": "Yerel WebM kaydını önizleyin, sonra indirin veya silin.", "description": "UI message." },
+  "videoDownloading": { "message": "İndiriliyor…", "description": "UI message." },
+  "videoDelete": { "message": "Videoyu sil", "description": "UI message." },
+  "videoUnavailable": { "message": "Bu video artık kullanılamıyor.", "description": "UI message." },
+  "videoPreviewFailed": { "message": "Bu video burada oynatılamadı. Orijinal dosyayı yine de indirebilirsiniz.", "description": "UI message." },
+  "videoDownloadFailed": { "message": "Video indirilemedi. Lütfen tekrar deneyin.", "description": "UI message." },
+  "videoDownloadInterrupted": { "message": "İndirme tamamlanmadı. Orijinal videonuz yerel olarak saklanmaya devam ediyor.", "description": "UI message." },
+  "videoDownloadUnverified": { "message": "İndirme başladı ancak tamamlandığı doğrulanamadı. Orijinal videonuz yerel olarak saklanmaya devam ediyor.", "description": "UI message." },
+  "videoDownloadCompleteTitle": { "message": "İndirme tamamlandı", "description": "UI message." },
+  "videoDownloadCompleteDescription": { "message": "Videonuz indirildi. Yerel orijinali şimdi silin veya 24 saat dolduktan sonraki ilk uzantı başlangıcında ya da sonuç erişiminde yapılacak temizliğe kadar saklayın.", "description": "UI message." },
+  "videoDeleteLocalCopy": { "message": "Yerel kopyayı sil", "description": "UI message." },
+  "videoKeepFor24Hours": { "message": "Temizliğe kadar sakla", "description": "UI message." },
+  "videoDeleteConfirmTitle": { "message": "Bu video silinsin mi?", "description": "UI message." },
+  "videoDeleteConfirmDescription": { "message": "Bu işlem yerel orijinali kalıcı olarak kaldırır ve geri alınamaz.", "description": "UI message." },
+  "videoDeletePermanently": { "message": "Kalıcı olarak sil", "description": "UI message." },
+  "videoDeleting": { "message": "Siliniyor…", "description": "UI message." },
+  "videoDeleteFailed": { "message": "Video silinemedi. Lütfen tekrar deneyin.", "description": "UI message." },
+  "videoLoading": { "message": "Video yükleniyor…", "description": "UI message." },
+  "commandPauseResumeVideo": { "message": "Video kaydını duraklat veya sürdür", "description": "UI message." },
+  "commandStopVideo": { "message": "Video kaydını bitir", "description": "UI message." },
+  "videoRecordSelectedArea": { "message": "Seçili alanı kaydet", "description": "UI message." },
+  "videoRegionDisclosureTitle": { "message": "Seçili alan kaydedilsin mi?", "description": "UI message." },
+  "videoRegionDisclosure": { "message": "WideSnap bu sekmede yalnızca seçtiğiniz alanı ve seçilirse sesini kaydeder. WebM video yalnızca bu cihazda kalır; siz daha önce silmezseniz WideSnap videoyu 24 saat sonra otomatik olarak siler.", "description": "UI message." },
+  "videoSelectArea": { "message": "Alanı seç", "description": "UI message." },
+  "videoRegionSelectionTitle": { "message": "Kaydedilecek alanı seçin", "description": "UI message." },
+  "videoRegionSelectionInstructions": { "message": "Seçmek için sürükleyin. Klavyede oklarla imleci taşıyın; Boşluk veya Enter ile başlangıcı sabitleyin, oklarla boyutlandırıp Enter ile onaylayın. Hızlı hareket için Shift'e basılı tutun; Esc iptal eder.", "description": "UI message." },
+  "videoEdit": { "message": "Videoyu düzenle", "description": "UI message." },
+  "videoEditTitle": { "message": "Videonu düzenle", "description": "UI message." },
+  "videoEditIntro": { "message": "Başlangıç ve bitişi ayarla, sekme sesini koru veya sessize al; ardından düzenlenmiş WebM’i indir.", "description": "UI message." },
+  "videoTrimRange": { "message": "Kesilecek aralık", "description": "UI message." },
+  "videoTrimStart": { "message": "Başlangıç", "description": "UI message." },
+  "videoTrimEnd": { "message": "Bitiş", "description": "UI message." },
+  "videoSeconds": { "message": "saniye", "description": "UI message." },
+  "videoKeepAudio": { "message": "Sekme sesini koru", "description": "UI message." },
+  "videoPreviewTrim": { "message": "Kesiti önizle", "description": "UI message." },
+  "videoDownloadEdited": { "message": "Düzenlenmiş videoyu indir", "description": "UI message." },
+  "videoCancelRender": { "message": "İşlemeyi iptal et", "description": "UI message." },
+  "videoRendering": { "message": "Video işleniyor: $PERCENT$%", "description": "UI message.", "placeholders": { "percent": { "content": "$1", "example": "42" } } },
+  "videoRenderFailed": { "message": "Düzenlenmiş video işlenemedi. Lütfen tekrar dene.", "description": "UI message." },
+  "videoResetEdits": { "message": "Düzenlemeleri sıfırla", "description": "UI message." },
+  "videoOriginalRecording": { "message": "Özgün kayıt", "description": "UI message." },
+  "videoDownloadOriginal": { "message": "Özgün kaydı indir", "description": "UI message." },
+  "videoOriginalPreserved": { "message": "Özgün kaydın değişmeden yerel olarak saklanır.", "description": "UI message." },
+  "videoRecentRecordings": { "message": "Son videolar", "description": "Tutulan yerel videolar için popup başlığı." },
+  "videoOpenResult": { "message": "Videoyu aç: $TITLE$", "description": "Tutulan videoyu yeniden açmak için erişilebilir etiket.", "placeholders": { "title": { "content": "$1", "example": "Ürün tanıtımı" } } },
+  "videoSpeed": { "message": "Hız", "description": "UI message." },
+  "videoSetStart": { "message": "Başlangıç yap ( [ )", "description": "UI message." },
+  "videoSetEnd": { "message": "Bitiş yap ( ] )", "description": "UI message." },
+  "videoStepBack": { "message": "-0.1sn", "description": "UI message." },
+  "videoStepForward": { "message": "+0.1sn", "description": "UI message." },
+  "videoVolume": { "message": "Ses", "description": "UI message." },
+  "videoShortcutsHint": { "message": "Kısayollar: [ (Başlangıç) · ] (Bitiş) · Alt+←/→ (±0.1sn)", "description": "UI message." },
+  "blurMode": { "message": "Bulanıklık modu", "description": "UI message." },
+  "blurModeSmooth": { "message": "Pürüzsüz", "description": "UI message." },
+  "blurModePixelate": { "message": "Mozaik", "description": "UI message." },
+  "customColor": { "message": "Özel renk", "description": "UI message." },
+  "videoDownloadGif": { "message": "GIF Olarak İndir", "description": "UI message." },
+  "eyeDropper": { "message": "Ekrandan renk seç", "description": "UI message." },
+  "cornerRadius": { "message": "Köşe Yuvarlama", "description": "UI message." },
+  "arrowEnd": { "message": "Ok Yönü", "description": "UI message." },
+  "arrowSingle": { "message": "Tek Yönlü", "description": "UI message." },
+  "arrowDouble": { "message": "Çift Yönlü", "description": "UI message." },
+  "lineStyle": { "message": "Çizgi Stili", "description": "UI message." },
+  "lineStyleSolid": { "message": "Düz", "description": "UI message." },
+  "lineStyleDashed": { "message": "Kesikli", "description": "UI message." },
+  "videoLoopPlayback": { "message": "Döngü", "description": "UI message." },
+  "toolSpotlight": { "message": "Spotlight", "description": "Spotlight tool." },
+  "toolMagnifier": { "message": "Büyüteç", "description": "Magnifier loupe tool." },
+  "toolStamp": { "message": "Damga", "description": "Stamp sticker tool." },
+  "layerTypeSpotlight": { "message": "Spotlight", "description": "Spotlight layer label." },
+  "layerTypeMagnifier": { "message": "Büyüteç", "description": "Magnifier layer label." },
+  "layerTypeStamp": { "message": "Damga", "description": "Stamp layer label." },
+  "spotlightSettings": { "message": "Spotlight ayarları", "description": "Spotlight tool settings." },
+  "magnifierSettings": { "message": "Büyüteç ayarları", "description": "Magnifier tool settings." },
+  "stampSettings": { "message": "Damga ayarları", "description": "Stamp tool settings." },
+  "spotlightDimOpacity": { "message": "Karartma opaklığı", "description": "Spotlight dim opacity." },
+  "magnifierZoom": { "message": "Yakınlaştırma", "description": "Magnifier zoom factor." },
+  "fontFamily": { "message": "Yazı tipi", "description": "Text font family." },
+  "textBackground": { "message": "Arka plan", "description": "Text background color." },
+  "fontSans": { "message": "Sans", "description": "Sans-serif font family." },
+  "fontSerif": { "message": "Serif", "description": "Serif font family." },
+  "fontMono": { "message": "Mono", "description": "Monospace font family." },
+  "fontComic": { "message": "Comic", "description": "Handwritten comic font family." },
+  "stampCheck": { "message": "Onay", "description": "Checkmark stamp." },
+  "stampCross": { "message": "Çarpı", "description": "Cross stamp." },
+  "stampWarning": { "message": "Uyarı", "description": "Warning stamp." },
+  "stampQuestion": { "message": "Soru", "description": "Question stamp." },
+  "stampStar": { "message": "Yıldız", "description": "Star stamp." },
+  "stampThumbUp": { "message": "Beğeni", "description": "Thumbs up stamp." },
+  "stampHeart": { "message": "Kalp", "description": "Heart stamp." },
+  "videoGifLimit": { "message": "GIF dışa aktarımı klip başına 15 saniyeyle sınırlıdır.", "description": "Animasyonlu GIF dışa aktarma süre sınırı." },
+  "copyingToClipboard": { "message": "Panoya kopyalanıyor…", "description": "Pano kopyalama ilerlemesi." }
+}
